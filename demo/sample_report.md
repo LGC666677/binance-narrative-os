@@ -1,116 +1,123 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-11-30T12:15:35.455834+00:00
+- 生成时间：2026-12-01T02:43:33.559034+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
 - 高风险伪叙事：0
 
 ## 今日摘要
 
-- 当前最强叙事是 Elon Musk: The USAID Truth，所在链为 Solana，叙事强度 85.87。
-- 当前平均叙事强度为 81.66，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 EVAA，来自 BSC，共振分数 100.0。
-- 记忆层显示 XDC NETWORK 当前处于“新出现”状态。
-- 当前最需要防止误判的叙事是 Uncertain:0xNeslie Comments on Binance Meme Mode，伪叙事风险 48.38。
-- 最新官方催化来自 币安最新公告：Binance Wallet to Discontinue Support for Zeta。
+- 当前最强叙事是 ABR，所在链为 Solana，叙事强度 89.45。
+- 当前平均叙事强度为 82.25，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 ZEC，来自 BSC，共振分数 100.0。
+- 记忆层显示 ABR 当前处于“新出现”状态。
+- 当前最需要防止误判的叙事是 Uncertain:Binance Wallet Meme Mode，伪叙事风险 48.38。
+- 最新官方催化来自 新币上新：Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01。
 
 ## 叙事雷达
 
-- Elon Musk: The USAID Truth | Solana | 降温中 | 强度 85.87 | 质量 80.53
-  - 主题摘要：Elon Musk reposts a tweet accusing USAID of being a massive money laundering scheme, highlighting specific expenditures like DEI programs in Serbia. This fuels political meme cult…
-  - 资金 100.00 / 广度 100.00 / 确认 11.52 / 脆弱性 24.00
+- ABR | Solana | 降温中 | 强度 89.45 | 质量 80.53
+  - 主题摘要：Multiple tokens named 「ABR」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 100.00 / 确认 11.52 / 脆弱性 0.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- UGOS | Solana | 降温中 | 强度 84.57 | 质量 74.98
-  - 主题摘要：Multiple tokens named 「UGOS」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 86.77 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- XDC NETWORK | Solana | 降温中 | 强度 82.70 | 质量 71.26
-  - 主题摘要：Multiple tokens named 「XDC NET」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 74.38 / 确认 4.32 / 脆弱性 0.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Pumpgasm | Solana | 降温中 | 强度 81.69 | 质量 71.66
-  - 主题摘要：PUMPGASM is a meme token inspired by the viral 'pumpgasm' phenomenon—people experiencing intense excitement when a project goes live. Created by pumpgasm_sol on X, it embraces the…
-  - 资金 100.00 / 广度 75.70 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Fortnite 2 Token | Solana | 降温中 | 强度 80.04 | 质量 75.91
-  - 主题摘要：According to intelligent dog's post, the user questions why a cryptocurrency token for 'Fortnite 2' has not been created yet, referencing a leak about the game's release date. Mul…
-  - 资金 100.00 / 广度 99.36 / 确认 7.92 / 脆弱性 24.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Uncertain:Binance Wallet Meme Mode | BSC | 加速中 | 强度 79.93 | 质量 81.71
-  - 主题摘要：Binance Wallet announces the upcoming launch of 'Meme Mode,' a new feature designed to streamline the entire meme token lifecycle, including discovery, tracking, trading, and revi…
-  - 资金 100.00 / 广度 95.99 / 确认 22.32 / 脆弱性 24.00
+- Alleged Fortnite Meme Coin | Solana | 加速中 | 强度 83.64 | 质量 77.08
+  - 主题摘要：According to The Dev's post, the author discusses the emergence of multiple tokens named 'Fortnite' on various launchpads, suggesting these are speculative projects ('larp') rathe…
+  - 资金 100.00 / 广度 84.82 / 确认 18.72 / 脆弱性 14.00
   - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Manager Bench | Solana | 降温中 | 强度 79.93 | 质量 68.97
-  - 主题摘要：Multiple tokens named 「MBENCH」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 66.73 / 确认 4.32 / 脆弱性 14.00
+- Anthropic official | Solana | 降温中 | 强度 83.46 | 质量 75.00
+  - 主题摘要：According to Pump.fun's post, the platform invites users to trade the Anthropic tokenized stock on Solana or Base and call out their trades via the app to be eligible for boosted…
+  - 资金 100.00 / 广度 86.83 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Bully | Solana | 降温中 | 强度 79.59 | 质量 71.51
-  - 主题摘要：According to Orenji's post, Billy came out of nowhere and saved the trenches once.
-  - 资金 100.00 / 广度 84.60 / 确认 11.52 / 脆弱性 24.00
+- Alleged Food Inu Token Launch | Solana | 加速中 | 强度 80.82 | 质量 72.49
+  - 主题摘要：According to terry's post, the Food Inu token is allegedly launched to generate fees for food distribution, contrasting with the S&P 500. This information is unverified. Please ex…
+  - 资金 100.00 / 广度 79.31 / 确认 18.72 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Uncertain:IShowFinance Discusses BNB-Pokemon Meme | BSC | 加速中 | 强度 80.61 | 质量 75.34
+  - 主题摘要：According to IShowFinance's post, the author references Binance's statement comparing BNB to Pikachu and proposes running a trading pair for a token named Pikachu. The post utiliz…
+  - 资金 100.00 / 广度 79.91 / 确认 18.72 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Alleged Fortnite Inu Meme | Solana | 加速中 | 强度 80.55 | 质量 71.77
+  - 主题摘要：According to the post, the author suggests launching a 'Fortnite Inu' token to capitalize on the release of Fortnite 2, claiming the market favors 'Inu' coins over 'Cat' coins. Th…
+  - 资金 100.00 / 广度 79.90 / 确认 18.72 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Exxon Energy Network | Solana | 降温中 | 强度 80.11 | 质量 69.62
+  - 主题摘要：Multiple tokens named 「EXEN」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 68.91 / 确认 4.32 / 脆弱性 0.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- SpaceX and Tesla Merger Talks | Solana | 降温中 | 强度 78.87 | 质量 68.74
-  - 主题摘要：According to CoinDesk's post, reports indicate that SpaceX and Tesla are in merger talks, potentially creating a major corporate Bitcoin treasury. The combined entities hold 30,22…
-  - 资金 100.00 / 广度 74.83 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Uncertain:0xNeslie Comments on Binance Meme Mode | BSC | 点火期 | 强度 74.76 | 质量 74.00
-  - 主题摘要：According to 0xNeslie's post, the user commented on Binance Wallet's Meme Mode feature, stating that the correct image was provided. The quoted content highlights the upcoming lau…
-  - 资金 96.96 / 广度 86.99 / 确认 15.12 / 脆弱性 24.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Flying Squirrel | BSC | 降温中 | 强度 73.99 | 质量 60.65
-  - 主题摘要：Multiple tokens named 「XFS」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 71.93 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- 汇金财富 1092924034 | BSC | 降温中 | 强度 71.14 | 质量 56.70
-  - 主题摘要：Multiple tokens named 「汇金财富」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 68.73 / 确认 11.52 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- CZ's Bruh Moment | BSC | 降温中 | 强度 68.94 | 质量 55.58
-  - 主题摘要：Binance前CEO CZ对网友tokoaxxx关于现场人物的推文仅回复了一个“Bruh…”，这种极简且带有无语感的回应引发了社区对其态度及背后故事的广泛猜测与调侃。
-  - 资金 100.00 / 广度 75.57 / 确认 15.12 / 脆弱性 24.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- 雪球2027 | BSC | 加速中 | 强度 68.78 | 质量 56.86
+- Alleged Fortnite Inu Coin Proposal | Solana | 加速中 | 强度 80.00 | 质量 71.06
+  - 主题摘要：According to edward's post, the author questions the absence of a Fortnite Inu coin, referencing the performance of FNCAT during a previous Fortnite event. The post suggests launc…
+  - 资金 100.00 / 广度 80.39 / 确认 18.72 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Alleged Frontier Inu Meme | Solana | 加速中 | 强度 80.00 | 质量 70.85
+  - 主题摘要：Multiple tokens named 「FI」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 79.87 / 确认 18.72 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Trading Card Coin | BSC | 加速中 | 强度 79.07 | 质量 67.99
+  - 主题摘要：According to CZ's post, he replied to a tweet regarding BNB Chain, stating that TCC is right. This endorsement links the TCC token to the BNB Chain ecosystem.
+  - 资金 100.00 / 广度 80.45 / 确认 19.44 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- 雪球2027 | BSC | 加速中 | 强度 74.48 | 质量 60.82
   - 主题摘要：Multiple tokens named 「雪球2027」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 70.61 / 确认 19.44 / 脆弱性 24.00
+  - 资金 100.00 / 广度 74.38 / 确认 19.44 / 脆弱性 14.00
   - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Uncertain:Binance Wallet Meme Mode | BSC | 点火期 | 强度 74.00 | 质量 74.34
+  - 主题摘要：Binance Wallet announces the upcoming launch of 'Meme Mode,' a new feature designed to streamline the entire meme token lifecycle, including discovery, tracking, trading, and revi…
+  - 资金 100.00 / 广度 97.06 / 确认 15.12 / 脆弱性 24.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- Flying Squirrel | BSC | 降温中 | 强度 72.86 | 质量 61.03
+  - 主题摘要：Multiple tokens named 「XFS」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 73.26 / 确认 4.32 / 脆弱性 24.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Uncertain:0xNeslie Comments on Binance Meme Mode | BSC | 点火期 | 强度 71.44 | 质量 67.66
+  - 主题摘要：According to 0xNeslie's post, the user commented on Binance Wallet's Meme Mode feature, stating that the correct image was provided. The quoted content highlights the upcoming lau…
+  - 资金 100.00 / 广度 86.82 / 确认 11.52 / 脆弱性 14.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
 
 ## 轮动地图
 
-- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 81.66，其中已确认叙事 0 个。
-- Uncertain:Binance Wallet Meme Mode 正在向主线升级: BSC 上该叙事处于“新出现”状态，值得持续跟踪。
-- Elon Musk: The USAID Truth 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
+- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 82.25，其中已确认叙事 0 个。
+- Alleged Fortnite Meme Coin 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
+- ABR 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
-- Uncertain:Binance Wallet Meme Mode | 质量 81.71 | 可交易性 100.00 | 风险 低
-- Elon Musk: The USAID Truth | 质量 80.53 | 可交易性 100.00 | 风险 低
-- Alleged Fortnite 2 Token | 质量 75.91 | 可交易性 100.00 | 风险 低
-- UGOS | 质量 74.98 | 可交易性 100.00 | 风险 低
-- Uncertain:0xNeslie Comments on Binance Meme Mode | 质量 74.00 | 可交易性 93.09 | 风险 低
-- Pumpgasm | 质量 71.66 | 可交易性 100.00 | 风险 低
-- Bully | 质量 71.51 | 可交易性 85.32 | 风险 低
-- XDC NETWORK | 质量 71.26 | 可交易性 100.00 | 风险 低
-- Manager Bench | 质量 68.97 | 可交易性 100.00 | 风险 低
-- SpaceX and Tesla Merger Talks | 质量 68.74 | 可交易性 91.13 | 风险 低
+- ABR | 质量 80.53 | 可交易性 100.00 | 风险 低
+- Alleged Fortnite Meme Coin | 质量 77.08 | 可交易性 98.40 | 风险 低
+- Uncertain:IShowFinance Discusses BNB-Pokemon Meme | 质量 75.34 | 可交易性 97.48 | 风险 低
+- Anthropic official | 质量 75.00 | 可交易性 100.00 | 风险 低
+- Uncertain:Binance Wallet Meme Mode | 质量 74.34 | 可交易性 100.00 | 风险 低
+- Alleged Food Inu Token Launch | 质量 72.49 | 可交易性 88.60 | 风险 低
+- Alleged Fortnite Inu Meme | 质量 71.77 | 可交易性 85.62 | 风险 低
+- Alleged Fortnite Inu Coin Proposal | 质量 71.06 | 可交易性 82.75 | 风险 低
+- Alleged Frontier Inu Meme | 质量 70.85 | 可交易性 82.57 | 风险 低
+- Exxon Energy Network | 质量 69.62 | 可交易性 100.00 | 风险 低
 
 ## 伪叙事风险
 
-- Uncertain:0xNeslie Comments on Binance Meme Mode | 风险 48.38 | 原因：流动性偏薄、近 1 小时净流入转负
-- Alleged Fortnite 2 Token | 风险 42.14 | 原因：流动性偏薄、近 1 小时净流入转负
+- Uncertain:Binance Wallet Meme Mode | 风险 48.38 | 原因：流动性偏薄、近 1 小时净流入转负
+- Uncertain:0xNeslie Comments on Binance Meme Mode | 风险 46.06 | 原因：流动性偏薄
+- Flying Squirrel | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
 
 ## 信号台
 
 - STX | BSC | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
-- Jacket | BSC | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
 - FLOAT | Solana | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
-- PEPE | Solana | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
+- TCC | BSC | 看多 | 新鲜度 94.36 | Trading Card Coin
 - NEURALINK | Solana | 看多 | 新鲜度 50.31 | 暂无直接叙事映射
-- FLOCK | Base | 看多 | 新鲜度 45.62 | 暂无直接叙事映射
 - 币安链能飞 | BSC | 看多 | 新鲜度 45.35 | 暂无直接叙事映射
 - wL1 | Base | 看多 | 新鲜度 43.26 | 暂无直接叙事映射
-- DRV | Base | 看多 | 新鲜度 39.00 | 暂无直接叙事映射
+- DRV | Base | 看多 | 新鲜度 43.13 | 暂无直接叙事映射
 
 ## 官方催化
 
+- [Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01](https://www.binance.com/zh-CN/support/announcement/detail/6656520f1f3444b1a29716254ea2c41d)
+  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region.&nbsp; Disclaimer: bStocks are offered through an Approved Prospectus in the ADGM an…
+- [Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01](https://www.binance.com/zh-CN/support/announcement/detail/f0af5f4dd2864cd288b8b74ce01952f5)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, To expand the list of trading choices offered on Binance S…
+- [December Affiliate Dual-Star Program: Hit Dual Targets, Enjoy New Invited User Rewards & Share the 450,000 USDC Prize Pool!](https://www.binance.com/zh-CN/support/announcement/detail/99195de7c4424c39a2629b245aac6c07)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is thrilled to launch the December Affiliate Dual-…
+- [December Referral Tournament: Invite Friends, Climb the Leaderboard and Earn Up to 1,000 USDC in Token Vouchers](https://www.binance.com/zh-CN/support/announcement/detail/3a34aacba88641caa0be195b556347ee)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is excited to launch the December Referral Tournam…
 - [Binance Wallet to Discontinue Support for Zeta](https://www.binance.com/zh-CN/support/announcement/detail/f12f6e530bb44008ade2e1b3b98a9506)
   - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians,&nbsp; Binance Wallet will discontinue support for the Zeta Chain effective from 2026-12-28 1…
 - [Introducing RWA Earn: Explore Real-World Asset Yield Opportunities in Binance Wallet](https://www.binance.com/zh-CN/support/announcement/detail/a083ee130bf34f3cb36d00364a8e3351)
@@ -119,22 +126,14 @@
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancians, Binance is excited to launch a new promotion where users can com…
 - [From Wall Street to Hong Kong: Trade Hong Kong Stocks, ETFs and HK bStocks on Binance](https://www.binance.com/zh-CN/support/announcement/detail/bacc7186b9bf46889f081561d8d7ff22)
   - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Binance Stocks is expanding to Hong Kong! Following the launch of U.S. stock trading, Binanc…
-- [Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30](https://www.binance.com/zh-CN/support/announcement/detail/515fd08935bd4b9c92096f0e1a18dc8c)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, To expand the list of trading choices offered on Binance S…
-- [Word of the Day: Test Your Knowledge on “Trust in Binance AI” to Unlock BNB Rewards!](https://www.binance.com/zh-CN/support/announcement/detail/06c340f8882b42738a57dee5708be286)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Disclaimer: This is not available for users in the EEA. Fellow Binancians, Bi…
-- [APAC Exclusive: Shop the Holidays with Binance Pay — Earn Up to 150 USDT Cashback and Enjoy 15% Off on Holiday Shopping](https://www.binance.com/zh-CN/support/announcement/detail/acde0dccdaad45268b091f363dc6988c)
-  - This is a general announcement. Products and services referred to here may not be available in your region. T&amp;Cs apply.&nbsp; Fellow Binancians, Binance Pay is excited to launch Shop the Holidays with Binance Pay ,…
-- [Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)](https://www.binance.com/zh-CN/support/announcement/detail/81280e617df24bf7a35ac5f109b1065a)
-  - This is a general Binance Exchange Notice and a Notice for the purposes of the Clearing Rules . Products and services referred to here may not be available in your region. Fellow Binancians, To expand the list of tradin…
-- [Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25](https://www.binance.com/zh-CN/support/announcement/detail/bbad3eb0d13f4a90954a38797b9077de)
+- [Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30](https://www.binance.com/zh-CN/support/announcement/detail/af27d587264a480d85166b57f3460868)
   - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region.&nbsp; Disclaimer: bStocks are offered through an Approved Prospectus in the ADGM an…
 
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：Elon Musk: The USAID Truth（Solana，分数 85.87）
-2. 共振最强代币：EVAA（BSC，共振 100.0）
-3. 记忆层变化：XDC NETWORK 当前为“新出现”
-4. 最新官方催化：Binance Wallet to Discontinue Support for Zeta
+1. 当前最强叙事：ABR（Solana，分数 89.45）
+2. 共振最强代币：ZEC（BSC，共振 100.0）
+3. 记忆层变化：ABR 当前为“新出现”
+4. 最新官方催化：Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01
 #Binance #NarrativeOS #OpenClaw
