@@ -1,100 +1,102 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-12-04T18:09:39.192921+00:00
+- 生成时间：2026-12-05T00:52:28.127596+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
-- 高风险伪叙事：0
+- 高风险伪叙事：1
 
 ## 今日摘要
 
-- 当前最强叙事是 Quantum Risk，所在链为 Solana，叙事强度 86.26。
-- 当前平均叙事强度为 83.04，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 EVAA，来自 BSC，共振分数 100.0。
-- 记忆层显示 Esoteric Allegedly Launches OPCAT Meme Coin 当前处于“新出现”状态。
-- 当前最需要防止误判的叙事是 Alleged Launch of Quantum Inu，伪叙事风险 45.02。
+- 当前最强叙事是 Alleged P=NIS Token Rumors，所在链为 Solana，叙事强度 83.27。
+- 当前平均叙事强度为 77.75，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 QQQ，来自 BSC，共振分数 100.0。
+- 记忆层显示 Alleged P=NIS Token Rumors 当前处于“新出现”状态。
+- 当前最需要防止误判的叙事是 Khamoo.andthegang Posts About Moodeng，伪叙事风险 54.14。
 - 最新官方催化来自 最新活动：Binance Alpha Trading Competition: Trade Stable (STABLE) and Share $200K Worth of Rewards (2026-12-04)。
 
 ## 叙事雷达
 
-- Quantum Risk | Solana | 降温中 | 强度 86.26 | 质量 78.25
-  - 主题摘要：Multiple tokens named 「QI」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 97.66 / 确认 4.32 / 脆弱性 14.00
+- Alleged P=NIS Token Rumors | Solana | 降温中 | 强度 83.27 | 质量 75.26
+  - 主题摘要：According to Beff (e/acc)'s post, the user commented on rumors regarding a token named P=NIS, stating the information is 'Big if true.' This indicates unverified claims about the…
+  - 资金 100.00 / 广度 79.78 / 确认 15.12 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- bao Comments on Post-Quantum Meme | Solana | 降温中 | 强度 84.48 | 质量 76.23
-  - 主题摘要：According to bao's post, bao commented on a shared Meme image regarding a post-quantum future, questioning the trend of users posting related logos.
-  - 资金 100.00 / 广度 90.94 / 确认 4.32 / 脆弱性 14.00
+- CZ: Crisis is Opportunity | BSC | 降温中 | 强度 82.49 | 质量 78.59
+  - 主题摘要：Binance founder CZ retweets Michael Saylor's bullish take on Bitcoin, adding the classic mantra 'A crisis is an opportunity.' This reinforces the resilient, buy-the-dip mindset pr…
+  - 资金 100.00 / 广度 93.52 / 确认 11.52 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Jesus Meme Coin Viral | Solana | 降温中 | 强度 84.21 | 质量 80.06
-  - 主题摘要：According to Jesse's post, the phrase "so did Jesus" is identified as a viral response to an insult. Jesse highlights the widespread adoption of this meme and suggests it will con…
-  - 资金 96.72 / 广度 100.00 / 确认 11.52 / 脆弱性 24.00
+- Digital Oil Fund | Solana | 降温中 | 强度 78.46 | 质量 67.76
+  - 主题摘要：Multiple tokens named 「DOF」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 62.69 / 确认 4.32 / 脆弱性 10.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Esoteric Allegedly Launches OPCAT Meme Coin | Solana | 加速中 | 强度 82.89 | 质量 71.58
-  - 主题摘要：Multiple tokens named 「OPCAT」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 85.69 / 确认 23.04 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Suzy Token Launch Event | Solana | 加速中 | 强度 82.84 | 质量 81.53
-  - 主题摘要：According to debchud1857's post, the SUZY token is allegedly live on Facebook. This information is unverified. Please exercise caution.
-  - 资金 100.00 / 广度 97.52 / 确认 19.44 / 脆弱性 24.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Chase Endorses Solana Quantum Finance | Solana | 降温中 | 强度 82.77 | 质量 73.43
-  - 主题摘要：According to chase's post, the individual expressed approval of the concept that Solana represents Quantum Finance, describing the idea as 'dope' in a reply to @meleemarkets.
-  - 资金 100.00 / 广度 85.86 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Launch of Quantum Inu | Solana | 降温中 | 强度 80.62 | 质量 71.73
-  - 主题摘要：According to mils's post, the author claims that while SI Narratives previously drove SI to 50m, the current focus on Quantum and PQC presents an opportunity to launch QI (Quantum…
-  - 资金 100.00 / 广度 87.14 / 确认 4.32 / 脆弱性 24.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Ree on Higgsfield and SlopCoin | Solana | 降温中 | 强度 80.22 | 质量 70.53
-  - 主题摘要：According to warwick 🌸🧇's post, the Steam Next Fest February 2027 Edition has been canceled. The author criticizes the event for being destroyed by generative AI content, referrin…
-  - 资金 100.00 / 广度 82.99 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Launch of Gengmao Meme Image | BSC | 降温中 | 强度 78.14 | 质量 74.95
+- Khamoo.andthegang Posts About Moodeng | Solana | 点火期 | 强度 77.85 | 质量 73.39
+  - 主题摘要：According to Khamoo.andthegang's post, the author shared a Meme image featuring a pygmy hippo, accompanied by hashtags referencing Moo Deng and Khao Kheow Open Zoo. The content hi…
+  - 资金 100.00 / 广度 100.00 / 确认 7.92 / 脆弱性 24.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- Alleged Launch of Gengmao Meme Image | BSC | 点火期 | 强度 77.42 | 质量 73.40
   - 主题摘要：According to dev派派's post, the author claims to have discovered a top-tier cat, dubbing it 'Gengmao' (Meme Cat) due to its meme-worthy appearance. The post asserts that the cat is…
-  - 资金 100.00 / 广度 83.88 / 确认 11.52 / 脆弱性 24.00
+  - 资金 100.00 / 广度 84.36 / 确认 15.12 / 脆弱性 14.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- zsaw Questions Market Crash Prediction | Solana | 降温中 | 强度 77.17 | 质量 73.98
+  - 主题摘要：According to d's post, d questions the absence of holder rewards for the Tom token despite its price reaching 16k, arguing that such rewards are necessary. This comment was posted…
+  - 资金 89.50 / 广度 83.42 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- SpaceXSI | BSC | 降温中 | 强度 75.48 | 质量 68.23
+- Alleged Quantum Cats Meme Campaign | Solana | 加速中 | 强度 76.62 | 质量 74.22
+  - 主题摘要：According to Chud's post, a Meme campaign titled 'Quantum Cats' is alleged to have pushed the OP_CAT protocol forward. The post claims a 'quantum meme' made by Bitcoin could chang…
+  - 资金 100.00 / 广度 79.69 / 确认 19.44 / 脆弱性 24.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Alleged OP_CAT Contributor | Solana | 加速中 | 强度 76.58 | 质量 74.15
+  - 主题摘要：Multiple tokens named 「OPCAT」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 80.80 / 确认 19.44 / 脆弱性 24.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Toly Discusses Bitcoin OP_CAT | Solana | 加速中 | 强度 76.05 | 质量 73.27
+  - 主题摘要：Multiple tokens named 「OPCAT」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 79.12 / 确认 19.44 / 脆弱性 24.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- OP_CAT | Solana | 加速中 | 强度 76.01 | 质量 73.21
+  - 主题摘要：Multiple tokens named 「OPCAT」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 78.55 / 确认 19.44 / 脆弱性 24.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- 牛来人生 | BSC | 加速中 | 强度 75.51 | 质量 67.02
+  - 主题摘要：Multiple tokens named 「牛来人生」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 49.15 / 确认 19.44 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- SpaceXSI | BSC | 降温中 | 强度 73.66 | 质量 66.73
   - 主题摘要：Multiple tokens named 「SpaceXSI」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 72.13 / 确认 11.52 / 脆弱性 14.00
+  - 资金 100.00 / 广度 72.25 / 确认 11.52 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Jixiangyang Meme Image | BSC | 降温中 | 强度 69.41 | 质量 57.50
-  - 主题摘要：According to 007|只找真角度's post, the user shared a Meme image of the 'Jixiangyang' (Auspicious Sheep), claiming it is the 2027 'Happy Spring Festival' mascot authorized by the China…
-  - 资金 100.00 / 广度 74.95 / 确认 15.12 / 脆弱性 24.00
+- Uncertain:CZ Shares Crypto Winter Photos | BSC | 降温中 | 强度 73.14 | 质量 63.50
+  - 主题摘要：CZ posted a photo from the previous crypto winter, noting it was taken directly from a camera without AI edits, and mentioned plans to share more similar content soon.
+  - 资金 100.00 / 广度 67.42 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Binance HK Tokenized Stocks | BSC | 降温中 | 强度 69.05 | 质量 67.74
-  - 主题摘要：Binance announces the launch of tokenized Hong Kong stocks and ETFs tradable with USDC, marking a significant expansion into regulated traditional finance assets. This initiative…
-  - 资金 100.00 / 广度 86.43 / 确认 15.12 / 脆弱性 24.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Death of Warren Buffett | BSC | 降温中 | 强度 68.72 | 质量 67.12
-  - 主题摘要：According to Watcher Guru's post, Warren Buffett has allegedly died at the age of 96. This information is unverified. Please exercise caution.
-  - 资金 100.00 / 广度 95.79 / 确认 7.92 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- 破茧人生🔥 | BSC | 加速中 | 强度 68.25 | 质量 57.02
+- 破茧人生🔥 | BSC | 加速中 | 强度 72.34 | 质量 59.57
   - 主题摘要：破茧人生🔥 is a meme token inspired by the concept of transformation and personal growth. It embodies the journey of overcoming challenges and achieving new heights, resonating with cr…
-  - 资金 100.00 / 广度 66.42 / 确认 18.72 / 脆弱性 24.00
+  - 资金 100.00 / 广度 66.78 / 确认 18.72 / 脆弱性 14.00
   - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
 
 ## 轮动地图
 
-- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 83.04，其中已确认叙事 0 个。
-- Esoteric Allegedly Launches OPCAT Meme Coin 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
-- Quantum Risk 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
+- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 77.75，其中已确认叙事 0 个。
+- Khamoo.andthegang Posts About Moodeng 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
+- Alleged P=NIS Token Rumors 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
-- Suzy Token Launch Event | 质量 81.53 | 可交易性 100.00 | 风险 低
-- Alleged Jesus Meme Coin Viral | 质量 80.06 | 可交易性 98.42 | 风险 低
-- Quantum Risk | 质量 78.25 | 可交易性 100.00 | 风险 低
-- bao Comments on Post-Quantum Meme | 质量 76.23 | 可交易性 100.00 | 风险 低
-- Alleged Launch of Gengmao Meme Image | 质量 74.95 | 可交易性 97.52 | 风险 低
-- Chase Endorses Solana Quantum Finance | 质量 73.43 | 可交易性 95.74 | 风险 低
-- Alleged Launch of Quantum Inu | 质量 71.73 | 可交易性 88.78 | 风险 低
-- Esoteric Allegedly Launches OPCAT Meme Coin | 质量 71.58 | 可交易性 76.03 | 风险 低
-- Ree on Higgsfield and SlopCoin | 质量 70.53 | 可交易性 100.00 | 风险 低
-- SpaceXSI | 质量 68.23 | 可交易性 100.00 | 风险 低
+- CZ: Crisis is Opportunity | 质量 78.59 | 可交易性 100.00 | 风险 低
+- Alleged P=NIS Token Rumors | 质量 75.26 | 可交易性 100.00 | 风险 低
+- Alleged Quantum Cats Meme Campaign | 质量 74.22 | 可交易性 93.45 | 风险 低
+- Alleged OP_CAT Contributor | 质量 74.15 | 可交易性 92.11 | 风险 低
+- zsaw Questions Market Crash Prediction | 质量 73.98 | 可交易性 100.00 | 风险 低
+- Alleged Launch of Gengmao Meme Image | 质量 73.40 | 可交易性 89.22 | 风险 低
+- Khamoo.andthegang Posts About Moodeng | 质量 73.39 | 可交易性 100.00 | 风险 低
+- Toly Discusses Bitcoin OP_CAT | 质量 73.27 | 可交易性 90.85 | 风险 低
+- OP_CAT | 质量 73.21 | 可交易性 91.23 | 风险 低
+- Digital Oil Fund | 质量 67.76 | 可交易性 100.00 | 风险 低
 
 ## 伪叙事风险
 
-- Alleged Launch of Quantum Inu | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- Khamoo.andthegang Posts About Moodeng | 风险 54.14 | 原因：流动性偏薄、近 1 小时净流入转负
+- zsaw Questions Market Crash Prediction | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- Alleged Launch of Gengmao Meme Image | 风险 43.18 | 原因：流动性偏薄
 
 ## 信号台
 
@@ -133,8 +135,8 @@
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：Quantum Risk（Solana，分数 86.26）
-2. 共振最强代币：EVAA（BSC，共振 100.0）
-3. 记忆层变化：Esoteric Allegedly Launches OPCAT Meme Coin 当前为“新出现”
+1. 当前最强叙事：Alleged P=NIS Token Rumors（Solana，分数 83.27）
+2. 共振最强代币：QQQ（BSC，共振 100.0）
+3. 记忆层变化：Alleged P=NIS Token Rumors 当前为“新出现”
 4. 最新官方催化：Binance Alpha Trading Competition: Trade Stable (STABLE) and Share $200K Worth of Rewards (2026-12-04)
 #Binance #NarrativeOS #OpenClaw
