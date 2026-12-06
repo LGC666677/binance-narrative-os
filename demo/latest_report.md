@@ -1,102 +1,104 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-12-06T04:04:42.471214+00:00
+- 生成时间：2026-12-06T13:19:00.932367+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
-- 高风险伪叙事：0
+- 高风险伪叙事：2
 
 ## 今日摘要
 
-- 当前最强叙事是 MrBeast，所在链为 Solana，叙事强度 84.63。
-- 当前平均叙事强度为 75.75，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 ANSEM，来自 Solana，共振分数 100.0。
-- 记忆层显示 MrBeast 当前处于“新出现”状态。
-- 当前最需要防止误判的叙事是 Uncertain:Colin Wu Suggests Exchanges Donate to GCC，伪叙事风险 46.06。
+- 当前最强叙事是 MrBeast，所在链为 Solana，叙事强度 85.33。
+- 当前平均叙事强度为 80.67，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 STRK，来自 Solana，共振分数 100.0。
+- 记忆层显示 Quantum Resistant Ledger 当前处于“新出现”状态。
+- 当前最需要防止误判的叙事是 Alleged QXM Token Launch，伪叙事风险 51.82。
 - 最新官方催化来自 币安最新公告：Advancing Security Together: Binance’s Initial Post-Quantum Actions and Industry Support Plan。
 
 ## 叙事雷达
 
-- MrBeast | Solana | 降温中 | 强度 84.63 | 质量 75.53
+- MrBeast | Solana | 降温中 | 强度 85.33 | 质量 76.24
   - 主题摘要：Multiple tokens named 「MrBeast」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 88.61 / 确认 4.32 / 脆弱性 14.00
+  - 资金 100.00 / 广度 90.95 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Asian Lives Matter Protest | BSC | 降温中 | 强度 81.82 | 质量 74.16
+- Quantum Resistant Ledger | Solana | 降温中 | 强度 83.67 | 质量 74.75
+  - 主题摘要：Multiple tokens named 「QRL」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 85.99 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- PQAI Bitcoin Transactions | Solana | 降温中 | 强度 83.09 | 质量 76.65
+  - 主题摘要：Multiple tokens named 「PQSB」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 92.45 / 确认 11.52 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Blip | Solana | 降温中 | 强度 81.59 | 质量 71.83
+  - 主题摘要：Blip is a neo bank token inspired by traditional banking systems, featuring a minimalist credit card logo. Created by Blip_Cards, it aims to provide financial services without KYC…
+  - 资金 100.00 / 广度 76.26 / 确认 4.32 / 脆弱性 14.13
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- CZ: Solution to Quantum Bitcoin | BSC | 加速中 | 强度 81.36 | 质量 75.92
+  - 主题摘要：CZ responds to news about quantum-proof Bitcoin technology with his signature optimistic slogan "When there is a problem, there is a solution," implying Binance or the crypto ecos…
+  - 资金 100.00 / 广度 89.37 / 确认 19.44 / 脆弱性 40.36
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- American Oil Reserve | Solana | 降温中 | 强度 78.98 | 质量 66.71
+  - 主题摘要：Multiple tokens named 「AMOR」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 72.98 / 确认 4.32 / 脆弱性 0.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- X Money Post-Quantum Security | Solana | 降温中 | 强度 78.81 | 质量 73.46
+  - 主题摘要：Multiple tokens named 「QXM」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 84.06 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Asian Lives Matter Protest | BSC | 点火期 | 强度 78.46 | 质量 76.36
   - 主题摘要：According to End Wokeness's post, thousands of Asians participated in an "Asian Lives Matter" protest in New York City, with the author noting that no stores were looted during th…
-  - 资金 100.00 / 广度 82.63 / 确认 15.12 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Mike Three Allegedly Launches TEST Token | Solana | 加速中 | 强度 79.63 | 质量 74.74
-  - 主题摘要：According to Mike Three's post, the term 'Testicular' is associated with a token named TEST. This information is unverified. Please exercise caution.
-  - 资金 100.00 / 广度 85.11 / 确认 18.84 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Quantum Resistant Bitcoin | Solana | 加速中 | 强度 75.88 | 质量 75.74
-  - 主题摘要：Multiple tokens named 「qrBTC」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 86.43 / 广度 90.56 / 确认 19.44 / 脆弱性 24.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Uncertain:Colin Wu Suggests Exchanges Donate to GCC | BSC | 点火期 | 强度 74.92 | 质量 71.73
-  - 主题摘要：According to Colin Wu's post, he suggests that major cryptocurrency exchanges including Binance, OKX, Bybit, Bitget, and Gate should each donate $1 million annually to GCC. He arg…
-  - 资金 100.00 / 广度 91.49 / 确认 11.52 / 脆弱性 14.00
+  - 资金 100.00 / 广度 89.59 / 确认 15.12 / 脆弱性 24.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Schrödinger‘s Bag | Solana | 降温中 | 强度 74.80 | 质量 62.66
-  - 主题摘要：Multiple tokens named 「Qbag」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 74.97 / 确认 4.32 / 脆弱性 14.00
+- Alleged QXM Token Launch | Solana | 点火期 | 强度 77.49 | 质量 71.71
+  - 主题摘要：According to bud41's post, the author discusses technical methods for transferring QXM tokens, suggesting pairing with SPCX and directing fees to Elon Musk via UsePaid. Token desc…
+  - 资金 100.00 / 广度 80.39 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- Elon Musk USDC Runner | Solana | 降温中 | 强度 76.37 | 质量 69.77
+  - 主题摘要：According to .'s post, the user quoted Elon Musk's promotion of '𝕏 Money' and linked it to 'usdc runner to heal market'. This activity is associated with the 'Quantum X Money' ($Q…
+  - 资金 100.00 / 广度 69.39 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Microsoft PIG-1 PQC | Solana | 降温中 | 强度 73.48 | 质量 59.60
-  - 主题摘要：According to xuegeng 💛❤️'s post, Microsoft is allegedly implementing a post-quantum cryptography standard named PIG-1. This claim references Microsoft's broader initiative to adop…
-  - 资金 100.00 / 广度 75.20 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- UOX | Solana | 降温中 | 强度 73.25 | 质量 64.57
-  - 主题摘要：UOX represents United Oil Exchange, a project focused on decentralized oil trading. The logo features a globe with an oil pump, symbolizing global energy markets. UOX aims to revo…
-  - 资金 100.00 / 广度 52.05 / 确认 4.32 / 脆弱性 24.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged 'The Little Guy' Meme Token | Solana | 降温中 | 强度 72.65 | 质量 60.15
-  - 主题摘要：According to d's post, the user discusses the concept of 'the little guy' in the context of crypto markets, emphasizing the importance of rewarding retail investors. The post refe…
-  - 资金 100.00 / 广度 77.40 / 确认 11.52 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Launch of Gengmao Meme Image | BSC | 加速中 | 强度 72.11 | 质量 67.19
-  - 主题摘要：According to dev派派's post, a cat image is identified as a top-tier meme, referred to as 'Gengmao'. The post claims the video has gained significant traction with high engagement,…
-  - 资金 100.00 / 广度 80.99 / 确认 19.44 / 脆弱性 24.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- USFF | Solana | 降温中 | 强度 71.67 | 质量 68.84
-  - 主题摘要：Multiple tokens named 「USFF」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 87.41 / 确认 7.92 / 脆弱性 0.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- intelligent dog shares Mousetronauts | BSC | 降温中 | 强度 70.40 | 质量 57.41
-  - 主题摘要：Multiple tokens named 「Mousetronauts」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 73.61 / 确认 4.32 / 脆弱性 24.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- No Content | BSC | 降温中 | 强度 68.51 | 质量 66.04
+- No Content | BSC | 点火期 | 强度 75.02 | 质量 71.28
   - 主题摘要：The provided tweet contains only a URL with no accompanying text or image content to analyze.
-  - 资金 100.00 / 广度 91.27 / 确认 15.12 / 脆弱性 24.00
+  - 资金 100.00 / 广度 91.82 / 确认 11.52 / 脆弱性 24.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- Alleged Launch of Gengmao Meme Image | BSC | 点火期 | 强度 72.69 | 质量 65.92
+  - 主题摘要：According to dev派派's post, the author claims to have discovered a top-tier cat, dubbing it 'Gengmao' (Meme Cat) due to its meme-worthy appearance. The post asserts that the cat is…
+  - 资金 100.00 / 广度 79.87 / 确认 15.12 / 脆弱性 14.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- Uncertain:Colin Wu Suggests Exchanges Donate to GCC | BSC | 降温中 | 强度 70.39 | 质量 69.78
+  - 主题摘要：According to Colin Wu's post, he suggests that major cryptocurrency exchanges including Binance, OKX, Bybit, Bitget, and Gate should each donate $1 million annually to GCC. He arg…
+  - 资金 100.00 / 广度 87.04 / 确认 11.52 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- AI Breaking RSA Encryption Risk | BSC | 加速中 | 强度 68.31 | 质量 53.40
-  - 主题摘要：According to Wilming's post, a leading AI laboratory has allegedly broken 2048-bit RSA encryption, potentially compromising half the internet. Wilming advises migrating to Ed25519…
-  - 资金 100.00 / 广度 59.83 / 确认 18.72 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- SpaceXSI | BSC | 降温中 | 强度 69.71 | 质量 63.06
+  - 主题摘要：Multiple tokens named 「SpaceXSI」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 62.29 / 确认 11.52 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
 
 ## 轮动地图
 
-- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 75.75，其中已确认叙事 0 个。
-- Mike Three Allegedly Launches TEST Token 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
+- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 80.67，其中已确认叙事 0 个。
+- CZ: Solution to Quantum Bitcoin 正在向主线升级: BSC 上该叙事处于“新出现”状态，值得持续跟踪。
 - MrBeast 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
-- Quantum Resistant Bitcoin | 质量 75.74 | 可交易性 100.00 | 风险 低
-- MrBeast | 质量 75.53 | 可交易性 100.00 | 风险 低
-- Mike Three Allegedly Launches TEST Token | 质量 74.74 | 可交易性 90.21 | 风险 低
-- Asian Lives Matter Protest | 质量 74.16 | 可交易性 93.48 | 风险 低
-- Uncertain:Colin Wu Suggests Exchanges Donate to GCC | 质量 71.73 | 可交易性 100.00 | 风险 低
-- USFF | 质量 68.84 | 可交易性 100.00 | 风险 低
-- Alleged Launch of Gengmao Meme Image | 质量 67.19 | 可交易性 85.18 | 风险 低
-- No Content | 质量 66.04 | 可交易性 79.21 | 风险 低
-- UOX | 质量 64.57 | 可交易性 100.00 | 风险 低
-- Schrödinger‘s Bag | 质量 62.66 | 可交易性 70.73 | 风险 低
+- PQAI Bitcoin Transactions | 质量 76.65 | 可交易性 100.00 | 风险 低
+- Asian Lives Matter Protest | 质量 76.36 | 可交易性 93.84 | 风险 低
+- MrBeast | 质量 76.24 | 可交易性 100.00 | 风险 低
+- CZ: Solution to Quantum Bitcoin | 质量 75.92 | 可交易性 89.44 | 风险 低
+- Quantum Resistant Ledger | 质量 74.75 | 可交易性 100.00 | 风险 低
+- X Money Post-Quantum Security | 质量 73.46 | 可交易性 97.64 | 风险 低
+- Blip | 质量 71.83 | 可交易性 100.00 | 风险 低
+- Alleged QXM Token Launch | 质量 71.71 | 可交易性 95.49 | 风险 低
+- No Content | 质量 71.28 | 可交易性 100.00 | 风险 低
+- Uncertain:Colin Wu Suggests Exchanges Donate to GCC | 质量 69.78 | 可交易性 100.00 | 风险 低
 
 ## 伪叙事风险
 
-- Uncertain:Colin Wu Suggests Exchanges Donate to GCC | 风险 46.06 | 原因：流动性偏薄
-- UOX | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- intelligent dog shares Mousetronauts | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- Alleged QXM Token Launch | 风险 51.82 | 原因：流动性偏薄
+- No Content | 风险 51.26 | 原因：流动性偏薄、近 1 小时净流入转负
+- Asian Lives Matter Protest | 风险 48.38 | 原因：流动性偏薄、近 1 小时净流入转负
+- Alleged Launch of Gengmao Meme Image | 风险 43.18 | 原因：流动性偏薄
+- CZ: Solution to Quantum Bitcoin | 风险 41.44 | 原因：流动性偏薄、近 1 小时净流入转负、龙头筹码集中度偏高
 
 ## 信号台
 
@@ -135,8 +137,8 @@
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：MrBeast（Solana，分数 84.63）
-2. 共振最强代币：ANSEM（Solana，共振 100.0）
-3. 记忆层变化：MrBeast 当前为“新出现”
+1. 当前最强叙事：MrBeast（Solana，分数 85.33）
+2. 共振最强代币：STRK（Solana，共振 100.0）
+3. 记忆层变化：Quantum Resistant Ledger 当前为“新出现”
 4. 最新官方催化：Advancing Security Together: Binance’s Initial Post-Quantum Actions and Industry Support Plan
 #Binance #NarrativeOS #OpenClaw
