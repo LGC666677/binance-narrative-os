@@ -1,118 +1,116 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-12-08T12:25:40.776434+00:00
+- 生成时间：2026-12-08T23:38:57.779496+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
-- 高风险伪叙事：2
+- 高风险伪叙事：0
 
 ## 今日摘要
 
-- 当前最强叙事是 Elon Musk Shares Floki Meme，所在链为 Solana，叙事强度 86.39。
-- 当前平均叙事强度为 80.25，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 CLAUDIA，来自 Solana，共振分数 100.0。
-- 记忆层显示 Elon Musk Shares Floki Meme 当前处于“新出现”状态。
-- 当前最需要防止误判的叙事是 Asian Lives Matter Protest，伪叙事风险 54.14。
+- 当前最强叙事是 UNITED GOLD RESERVE，所在链为 Solana，叙事强度 87.66。
+- 当前平均叙事强度为 83.93，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 NIO，来自 Solana，共振分数 100.0。
+- 记忆层显示 Asian Lives Matter Protest 当前处于“强化”状态。
+- 当前最需要防止误判的叙事是 Liang Jietai's Cousin GoFundMe Campaign，伪叙事风险 46.06。
 - 最新官方催化来自 币安最新公告：Introducing Strategy Hub on Binance AI Pro。
 
 ## 叙事雷达
 
-- Elon Musk Shares Floki Meme | Solana | 加速中 | 强度 86.39 | 质量 76.70
-  - 主题摘要：Elon Musk shared a Meme image featuring the Floki character on his social media account. The post includes a link to the image, highlighting the association between the celebrity…
-  - 资金 100.00 / 广度 90.15 / 确认 19.44 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Digital Oil Fund | Solana | 降温中 | 强度 84.59 | 质量 74.23
-  - 主题摘要：Multiple tokens named 「DOF」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 84.27 / 确认 4.32 / 脆弱性 0.00
+- UNITED GOLD RESERVE | Solana | 降温中 | 强度 87.66 | 质量 78.95
+  - 主题摘要：AU79 represents UNITED GOLD RESERVE, inspired by gold's historical significance as a stable reserve asset. The logo features a stylized 'G' on a golden background, symbolizing wea…
+  - 资金 100.00 / 广度 100.00 / 确认 4.32 / 脆弱性 10.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- USOV | Solana | 降温中 | 强度 81.90 | 质量 73.97
-  - 主题摘要：Multiple tokens named 「USOV」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 83.41 / 确认 4.32 / 脆弱性 24.00
+- Alleged Asian Lives Matter Meme Image | Solana | 降温中 | 强度 87.42 | 质量 80.55
+  - 主题摘要：According to d's post, the user shared a Meme image titled 'Asian Lives Matter' in response to a quoted tweet regarding the tragic death of Jie Cai (Jacky) Liang. The post links t…
+  - 资金 100.00 / 广度 97.95 / 确认 14.40 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Liang Jietai's Cousin GoFundMe Campaign | BSC | 点火期 | 强度 80.04 | 质量 80.53
+- Asian Lives Matter Protest | BSC | 加速中 | 强度 86.33 | 质量 80.64
   - 主题摘要：Multiple tokens named 「ALM」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 100.00 / 确认 11.52 / 脆弱性 24.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- CZ Donated $20k | BSC | 降温中 | 强度 79.95 | 质量 71.20
-  - 主题摘要：CZ announces a $20,000 donation made through his lawyer in memory of Liang Jie Cai, supporting his family and calling for accountability. This reflects a somber, charitable gestur…
-  - 资金 100.00 / 广度 83.74 / 确认 4.32 / 脆弱性 24.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- ABR | Solana | 降温中 | 强度 78.62 | 质量 67.55
-  - 主题摘要：Multiple tokens named 「ABR」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 61.99 / 确认 4.32 / 脆弱性 10.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Liang Jie Chai Token Issuance | Solana | 加速中 | 强度 78.08 | 质量 73.55
-  - 主题摘要：According to Glitch's post, a token named "Justice for Liang Jie Chai" (LIANG) is associated with a fundraising campaign for a Chinese immigrant attacked in New York. Glitch claim…
-  - 资金 100.00 / 广度 84.60 / 确认 19.44 / 脆弱性 19.49
+  - 资金 100.00 / 广度 94.55 / 确认 19.44 / 脆弱性 14.00
   - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Buitengebieden Shares Japan Penguin Christmas Photos | Solana | 降温中 | 强度 77.97 | 质量 68.54
-  - 主题摘要：According to Buitengebieden's post, the author shared images of penguins at Matsue Vogel Park in Shimane, Japan, celebrating Christmas. The content highlights the festive atmosphe…
-  - 资金 100.00 / 广度 76.73 / 确认 11.52 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Polina Shares Poppy Article | Solana | 加速中 | 强度 77.67 | 质量 73.18
-  - 主题摘要：According to Polina's post, she shared an article link related to the 'Justice For Poppy' token. The content focuses on this specific cryptocurrency token, with no additional comm…
-  - 资金 100.00 / 广度 86.07 / 确认 18.72 / 脆弱性 24.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Alleged MIM Rune Launch | Solana | 点火期 | 强度 76.77 | 质量 74.57
-  - 主题摘要：According to Esoteric's post, the Etchy launchpad is allegedly launching Magic Internet Money (MIM) as a Bitcoin Rune, with tokens tradable on Solana. The post highlights MIM's re…
-  - 资金 100.00 / 广度 99.25 / 确认 7.92 / 脆弱性 14.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Asian Lives Matter Protest | BSC | 点火期 | 强度 76.58 | 质量 73.94
-  - 主题摘要：According to End Wokeness's post, thousands of Asians participated in an "Asian Lives Matter" protest in New York City, with the author noting that no stores were looted during th…
-  - 资金 100.00 / 广度 92.36 / 确认 7.92 / 脆弱性 24.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- CZ Honors Liang Jie Cai | BSC | 点火期 | 强度 76.28 | 质量 75.30
+- CZ Honors Liang Jie Cai | Solana | 降温中 | 强度 85.50 | 质量 80.04
   - 主题摘要：CZ announces a donation in memory of Liang Jie Cai to support his family and seeks accountability for his death.
-  - 资金 100.00 / 广度 91.78 / 确认 15.12 / 脆弱性 24.00
+  - 资金 100.00 / 广度 96.24 / 确认 14.40 / 脆弱性 24.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- I_getsjiggy Proposes Heart Mascot for Anti-Asian Hate Campaign | Solana | 降温中 | 强度 84.63 | 质量 76.15
+  - 主题摘要：According to I_getsjiggy's post, the author argues that the heart symbol should serve as the official mascot for the Stop Asian Hate movement, citing its presence in existing publ…
+  - 资金 100.00 / 广度 86.19 / 确认 14.40 / 脆弱性 24.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- CZ Honors Liang Jie Cai | BSC | 点火期 | 强度 82.37 | 质量 79.29
+  - 主题摘要：CZ announces a donation in memory of Liang Jie Cai to support his family and seeks accountability for his death.
+  - 资金 100.00 / 广度 93.22 / 确认 15.12 / 脆弱性 14.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Alleged Miaomiao Meme Cat | BSC | 点火期 | 强度 75.78 | 质量 71.46
+- Asian Lives Matter Token | Solana | 降温中 | 强度 82.28 | 质量 72.15
+  - 主题摘要：According to bruh fish's post, thousands of Asians participated in an "Asian Lives Matter" protest in New York City. The post highlights that the demonstration proceeded peacefull…
+  - 资金 100.00 / 广度 86.18 / 确认 14.40 / 脆弱性 24.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Elon Musk Endorses SF Kids Giveaway | Solana | 降温中 | 强度 81.74 | 质量 71.43
+  - 主题摘要：Elon Musk 'Cool'-ed a news report about a San Francisco billionaire giving $100 to 60,000 children. This endorsement by the world's richest man validates a massive local wealth di…
+  - 资金 100.00 / 广度 77.85 / 确认 14.40 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Asian Lives Matter Protest | Solana | 降温中 | 强度 81.12 | 质量 72.85
+  - 主题摘要：According to End Wokeness's post, thousands of Asians participated in an "Asian Lives Matter" protest in New York City, with the author noting that no stores were looted during th…
+  - 资金 100.00 / 广度 90.48 / 确认 14.40 / 脆弱性 24.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Alleged RUMORS Meme Coin | Solana | 降温中 | 强度 81.09 | 质量 71.00
+  - 主题摘要：According to Esoteric's post, the phrase "hearing rumors" is trending on X, prompting speculation about its potential as a meme. Esoteric suggests launching a classic meme based o…
+  - 资金 100.00 / 广度 82.74 / 确认 15.12 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Liang Jietai's Cousin GoFundMe Campaign | BSC | 点火期 | 强度 80.15 | 质量 80.53
+  - 主题摘要：Multiple tokens named 「ALM」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 100.00 / 确认 11.52 / 脆弱性 14.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- CZ Donated $20k | BSC | 降温中 | 强度 76.05 | 质量 67.39
+  - 主题摘要：CZ announces a $20,000 donation made through his lawyer in memory of Liang Jie Cai, supporting his family and calling for accountability. This reflects a somber, charitable gestur…
+  - 资金 100.00 / 广度 88.81 / 确认 4.32 / 脆弱性 24.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Alleged Miaomiao Meme Cat | BSC | 点火期 | 强度 69.39 | 质量 61.52
   - 主题摘要：According to Hughman's post, a cat named Miaomiao, adopted by a grandmother, posted an image mimicking the Doge pose, which generated significant engagement. This content is assoc…
-  - 资金 100.00 / 广度 79.59 / 确认 11.52 / 脆弱性 14.00
+  - 资金 100.00 / 广度 76.76 / 确认 11.52 / 脆弱性 14.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- BCB | BSC | 降温中 | 强度 75.59 | 质量 69.21
-  - 主题摘要：Multiple tokens named 「BCB」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 67.54 / 确认 4.32 / 脆弱性 24.00
+- 牛来人生 | BSC | 降温中 | 强度 68.11 | 质量 53.04
+  - 主题摘要：Multiple tokens named 「牛来人生」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 61.41 / 确认 14.40 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
 
 ## 轮动地图
 
-- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 80.25，其中已确认叙事 0 个。
-- Elon Musk Shares Floki Meme 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
-- Digital Oil Fund 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
+- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 83.93，其中已确认叙事 0 个。
+- Asian Lives Matter Protest 正在向主线升级: BSC 上该叙事处于“强化”状态，值得持续跟踪。
+- UNITED GOLD RESERVE 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
+- Asian Lives Matter Protest | 质量 80.64 | 可交易性 100.00 | 风险 低
+- Alleged Asian Lives Matter Meme Image | 质量 80.55 | 可交易性 100.00 | 风险 低
 - Liang Jietai's Cousin GoFundMe Campaign | 质量 80.53 | 可交易性 100.00 | 风险 低
-- Elon Musk Shares Floki Meme | 质量 76.70 | 可交易性 91.25 | 风险 低
-- CZ Honors Liang Jie Cai | 质量 75.30 | 可交易性 93.81 | 风险 低
-- Alleged MIM Rune Launch | 质量 74.57 | 可交易性 100.00 | 风险 低
-- Digital Oil Fund | 质量 74.23 | 可交易性 100.00 | 风险 低
-- USOV | 质量 73.97 | 可交易性 100.00 | 风险 低
-- Asian Lives Matter Protest | 质量 73.94 | 可交易性 89.91 | 风险 低
-- Alleged Liang Jie Chai Token Issuance | 质量 73.55 | 可交易性 94.68 | 风险 低
-- Polina Shares Poppy Article | 质量 73.18 | 可交易性 84.12 | 风险 低
-- Alleged Miaomiao Meme Cat | 质量 71.46 | 可交易性 90.16 | 风险 低
+- CZ Honors Liang Jie Cai | 质量 80.04 | 可交易性 100.00 | 风险 低
+- CZ Honors Liang Jie Cai | 质量 79.29 | 可交易性 100.00 | 风险 低
+- UNITED GOLD RESERVE | 质量 78.95 | 可交易性 100.00 | 风险 低
+- I_getsjiggy Proposes Heart Mascot for Anti-Asian Hate Campaign | 质量 76.15 | 可交易性 97.09 | 风险 低
+- Asian Lives Matter Protest | 质量 72.85 | 可交易性 85.15 | 风险 低
+- Asian Lives Matter Token | 质量 72.15 | 可交易性 83.76 | 风险 低
+- Elon Musk Endorses SF Kids Giveaway | 质量 71.43 | 可交易性 89.69 | 风险 低
 
 ## 伪叙事风险
 
-- Asian Lives Matter Protest | 风险 54.14 | 原因：流动性偏薄、近 1 小时净流入转负
-- Liang Jietai's Cousin GoFundMe Campaign | 风险 51.26 | 原因：流动性偏薄、近 1 小时净流入转负
-- Alleged MIM Rune Launch | 风险 48.94 | 原因：流动性偏薄
-- CZ Honors Liang Jie Cai | 风险 48.38 | 原因：流动性偏薄、近 1 小时净流入转负
+- Liang Jietai's Cousin GoFundMe Campaign | 风险 46.06 | 原因：流动性偏薄
 - Alleged Miaomiao Meme Cat | 风险 46.06 | 原因：流动性偏薄
-- USOV | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- CZ Donated $20k | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- CZ Honors Liang Jie Cai | 风险 43.18 | 原因：流动性偏薄
 
 ## 信号台
 
-- ALM | BSC | 看多 | 新鲜度 100.00 | Liang Jietai's Cousin GoFundMe Campaign
+- ALM | BSC | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
 - 小蚂蚁 | BSC | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
 - 雪球 | BSC | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
-- ONE | BSC | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
 - bro | Solana | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
-- Warren | Solana | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
-- BUFFETT | Solana | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
-- CLAUDIA | Solana | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
 - P=NIS | Solana | 看多 | 新鲜度 95.10 | 暂无直接叙事映射
 - 4Gacha | BSC | 看多 | 新鲜度 71.12 | 暂无直接叙事映射
+- ALM | BSC | 看多 | 新鲜度 66.20 | Asian Lives Matter Protest
+- BITCOINER | Solana | 看多 | 新鲜度 65.42 | 暂无直接叙事映射
+- FISTGEN | BSC | 看多 | 新鲜度 57.81 | 暂无直接叙事映射
+- WBTC | Solana | 看多 | 新鲜度 55.92 | 暂无直接叙事映射
 
 ## 官方催化
 
@@ -138,8 +136,8 @@
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：Elon Musk Shares Floki Meme（Solana，分数 86.39）
-2. 共振最强代币：CLAUDIA（Solana，共振 100.0）
-3. 记忆层变化：Elon Musk Shares Floki Meme 当前为“新出现”
+1. 当前最强叙事：UNITED GOLD RESERVE（Solana，分数 87.66）
+2. 共振最强代币：NIO（Solana，共振 100.0）
+3. 记忆层变化：Asian Lives Matter Protest 当前为“强化”
 4. 最新官方催化：Introducing Strategy Hub on Binance AI Pro
 #Binance #NarrativeOS #OpenClaw
