@@ -1,142 +1,145 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-12-09T07:54:38.287149+00:00
+- 生成时间：2026-12-09T22:47:23.260077+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
-- 高风险伪叙事：1
+- 高风险伪叙事：2
 
 ## 今日摘要
 
-- 当前最强叙事是 UNITED GOLD RESERVE，所在链为 Solana，叙事强度 85.77。
-- 当前平均叙事强度为 82.36，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 PUMP，来自 Solana，共振分数 78.75。
-- 记忆层显示 UNITED GOLD RESERVE 当前处于“新出现”状态。
+- 当前最强叙事是 Alleged TWO Token Launch，所在链为 Solana，叙事强度 85.22。
+- 当前平均叙事强度为 83.38，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 STRN，来自 BSC，共振分数 100.0。
+- 记忆层显示 Alleged TWO Token Launch 当前处于“新出现”状态。
 - 当前最需要防止误判的叙事是 Asian Lives Matter Protest，伪叙事风险 54.14。
-- 最新官方催化来自 最新活动：The On-Chain Trade & Win Campaign Season 8: Now Accessible on Binance Wallet With $100,000 Worth of Rewards。
+- 最新官方催化来自 币安最新公告：Binance Will Support Cypherpunk Technologies (CYPH) 1-for-10 Reverse Stock Split via bStocks。
 
 ## 叙事雷达
 
-- UNITED GOLD RESERVE | Solana | 降温中 | 强度 85.77 | 质量 75.46
+- Alleged TWO Token Launch | Solana | 加速中 | 强度 85.22 | 质量 78.25
+  - 主题摘要：According to Milero's post, an indie developer created a viral anonymous chat website called TwoStrangers, which is now seeking donations for server costs. The post references a t…
+  - 资金 100.00 / 广度 86.58 / 确认 19.44 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Advay Launches Two Strangers Site | Solana | 加速中 | 强度 84.71 | 质量 77.73
+  - 主题摘要：According to advay's post, advay developed a text-only website named Two Strangers, which facilitates anonymous conversations between two random strangers. This project aligns wit…
+  - 资金 100.00 / 广度 84.84 / 确认 19.44 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- USOV | Solana | 降温中 | 强度 84.59 | 质量 77.05
+  - 主题摘要：Multiple tokens named 「USOV」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 93.67 / 确认 4.32 / 脆弱性 10.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- UNITED GOLD RESERVE | Solana | 降温中 | 强度 83.91 | 质量 74.47
   - 主题摘要：Multiple tokens named 「AU79」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 88.36 / 确认 4.32 / 脆弱性 0.00
+  - 资金 100.00 / 广度 88.23 / 确认 0.00 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Elon Musk Endorses SF Kids Giveaway | Solana | 降温中 | 强度 85.03 | 质量 74.43
-  - 主题摘要：Elon Musk 'Cool'-ed a news report about a San Francisco billionaire giving $100 to 60,000 children. This endorsement by the world's richest man validates a massive local wealth di…
-  - 资金 100.00 / 广度 88.03 / 确认 15.12 / 脆弱性 14.00
+- Senator Lummis Introduces HOLD Act | Solana | 降温中 | 强度 83.09 | 质量 79.93
+  - 主题摘要：According to Senator Cynthia Lummis's post, she introduced the HOLD Act to ensure consumers understand how large funds will protect their assets in the event of a Bitcoin network…
+  - 资金 100.00 / 广度 99.68 / 确认 14.40 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Asian Lives Matter Meme Image | Solana | 加速中 | 强度 84.09 | 质量 78.70
-  - 主题摘要：According to d's post, the user shared a Meme image titled 'Asian Lives Matter' in response to a quoted tweet regarding the tragic death of Jie Cai (Jacky) Liang. The post links t…
-  - 资金 100.00 / 广度 97.00 / 确认 19.44 / 脆弱性 14.00
+- Groktora | Solana | 降温中 | 强度 82.62 | 质量 71.01
+  - 主题摘要：Multiple tokens named 「GROKTORA」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 73.53 / 确认 4.32 / 脆弱性 0.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Alleged TwoStrangers Meme Token | Solana | 加速中 | 强度 82.01 | 质量 72.95
+  - 主题摘要：According to advay's post, the crypto community allegedly created a pump fun token for the TwoStrangers website, which reportedly generated 23 million views and 10k+ active users.…
+  - 资金 100.00 / 广度 84.81 / 确认 19.44 / 脆弱性 14.00
   - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Asian Lives Matter Protest | Solana | 加速中 | 强度 82.78 | 质量 76.58
-  - 主题摘要：According to End Wokeness's post, thousands of Asians participated in an "Asian Lives Matter" protest in New York City, with the author noting that no stores were looted during th…
-  - 资金 100.00 / 广度 91.05 / 确认 19.44 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Asian Lives Matter Token | Solana | 加速中 | 强度 82.45 | 质量 76.20
-  - 主题摘要：According to bruh fish's post, thousands of Asians participated in an "Asian Lives Matter" protest in New York City. The post highlights that the demonstration proceeded peacefull…
-  - 资金 100.00 / 广度 89.06 / 确认 19.44 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Ansem Discusses Cloudflare Rumors | Solana | 降温中 | 强度 80.61 | 质量 74.14
-  - 主题摘要：According to Ansem 🐂🀄️'s post, the individual raises questions regarding rumors concerning Cloudflare. The post inquires if others are aware of these discussions, highlighting a s…
-  - 资金 100.00 / 广度 81.34 / 确认 7.92 / 脆弱性 14.00
+- Liang Jietai's Cousin GoFundMe Campaign | BSC | 降温中 | 强度 81.89 | 质量 77.75
+  - 主题摘要：According to 我肯定会发财！'s post, Liang Jietai's cousin has initiated a fundraising campaign on GoFundMe. The author notes that the platform previously supported cryptocurrency donatio…
+  - 资金 100.00 / 广度 98.42 / 确认 15.12 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- CEOcat Bitcoin Sale Meme | Solana | 降温中 | 强度 80.35 | 质量 74.56
-  - 主题摘要：According to the "CEO" cat's post, the author expresses regret over having sold Bitcoin at a price of $126,000. The content reflects a personal sentiment regarding a hypothetical…
-  - 资金 100.00 / 广度 91.13 / 确认 11.52 / 脆弱性 14.00
+- Henry 🐂🀄️ Discusses Cupsey Token | Solana | 降温中 | 强度 80.88 | 质量 72.38
+  - 主题摘要：According to Henry 🐂🀄️'s post, the Cupsey token has reached 1 million in callout rewards. He suggests pairing it to pump and mentions The Grindoor, indicating a potential promotio…
+  - 资金 100.00 / 广度 90.17 / 确认 0.00 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Asian Lives Matter Protest | BSC | 点火期 | 强度 80.03 | 质量 77.68
-  - 主题摘要：According to End Wokeness's post, thousands of Asians participated in an "Asian Lives Matter" protest in New York City, with the author noting that no stores were looted during th…
-  - 资金 100.00 / 广度 93.13 / 确认 7.92 / 脆弱性 24.00
+- CZ on CCTV: Unity is Strength | BSC | 降温中 | 强度 80.13 | 质量 74.93
+  - 主题摘要：Binance创始人CZ回复网友关于其登上中国中央电视台的新闻，引用“团结就是力量”这一经典标语。这一事件象征着加密货币与传统主流媒体的罕见互动，具有强烈的讽刺和娱乐色彩，暗示BNB社区的正统性与凝聚力。
+  - 资金 100.00 / 广度 87.15 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- CZ Honors Liang Jie Cai | BSC | 点火期 | 强度 75.77 | 质量 74.03
+  - 主题摘要：CZ announces a donation in memory of Liang Jie Cai to support his family and seeks accountability for his death.
+  - 资金 100.00 / 广度 92.72 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Alleged bullieve Token | Solana | 降温中 | 强度 77.78 | 质量 69.57
-  - 主题摘要：According to CoinMarketCap's post, the entity allegedly launched a token named Bullieve. This information is unverified. Please exercise caution.
-  - 资金 100.00 / 广度 81.40 / 确认 4.32 / 脆弱性 24.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Liang Jietai's Cousin GoFundMe Campaign | BSC | 点火期 | 强度 76.50 | 质量 74.50
-  - 主题摘要：Multiple tokens named 「ALM」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 100.00 / 确认 7.92 / 脆弱性 14.00
+- Asian Lives Matter Protest | BSC | 点火期 | 强度 73.51 | 质量 71.37
+  - 主题摘要：According to End Wokeness's post, thousands of Asians participated in an "Asian Lives Matter" protest in New York City, with the author noting that no stores were looted during th…
+  - 资金 100.00 / 广度 91.35 / 确认 7.92 / 脆弱性 24.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Justin Sun Mourns Liang Jiecai | BSC | 加速中 | 强度 75.86 | 质量 64.89
-  - 主题摘要：According to 孙宇晨（去过太空版）🧑‍🚀's post, Justin Sun mourned Liang Jiecai, a Chinese chef in New York who died after being assaulted. Sun donated $150,000 to support Liang's family and u…
-  - 资金 100.00 / 广度 76.21 / 确认 22.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Scarab Claims to Take Over Trading | BSC | 降温中 | 强度 73.54 | 质量 66.90
-  - 主题摘要：According to 屎壳郎 Scarab's post, the entity claims to take over the trading of a new coin on Flap, using a 2% tax for automated market making and buybacks. Scarab asserts this incr…
-  - 资金 100.00 / 广度 84.52 / 确认 4.32 / 脆弱性 14.00
+- CZ Donated $20k | BSC | 降温中 | 强度 73.15 | 质量 64.11
+  - 主题摘要：CZ announces a $20,000 donation made through his lawyer in memory of Liang Jie Cai, supporting his family and calling for accountability. This reflects a somber, charitable gestur…
+  - 资金 100.00 / 广度 89.44 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- No Content | BSC | 降温中 | 强度 70.85 | 质量 64.24
-  - 主题摘要：The provided tweet contains only a URL with no accompanying text or image content to analyze.
-  - 资金 100.00 / 广度 75.41 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- CZ: Solution to Quantum Bitcoin | BSC | 降温中 | 强度 69.16 | 质量 61.34
-  - 主题摘要：CZ responds to news about quantum-proof Bitcoin technology with his signature optimistic slogan "When there is a problem, there is a solution," implying Binance or the crypto ecos…
-  - 资金 100.00 / 广度 73.34 / 确认 7.92 / 脆弱性 14.00
+- 首创全球公排系统羊年最火IP | BSC | 降温中 | 强度 72.33 | 质量 62.13
+  - 主题摘要：Multiple tokens named 「羊礼」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 74.95 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
 
 ## 轮动地图
 
-- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 82.36，其中已确认叙事 0 个。
-- Justin Sun Mourns Liang Jiecai 正在向主线升级: BSC 上该叙事处于“新出现”状态，值得持续跟踪。
-- UNITED GOLD RESERVE 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
+- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 83.38，其中已确认叙事 0 个。
+- Alleged TWO Token Launch 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
+- USOV 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
-- Alleged Asian Lives Matter Meme Image | 质量 78.70 | 可交易性 100.00 | 风险 低
-- Asian Lives Matter Protest | 质量 77.68 | 可交易性 100.00 | 风险 低
-- Asian Lives Matter Protest | 质量 76.58 | 可交易性 100.00 | 风险 低
-- Asian Lives Matter Token | 质量 76.20 | 可交易性 100.00 | 风险 低
-- UNITED GOLD RESERVE | 质量 75.46 | 可交易性 100.00 | 风险 低
-- CEOcat Bitcoin Sale Meme | 质量 74.56 | 可交易性 100.00 | 风险 低
-- Liang Jietai's Cousin GoFundMe Campaign | 质量 74.50 | 可交易性 100.00 | 风险 低
-- Elon Musk Endorses SF Kids Giveaway | 质量 74.43 | 可交易性 88.98 | 风险 低
-- Ansem Discusses Cloudflare Rumors | 质量 74.14 | 可交易性 100.00 | 风险 低
-- Alleged bullieve Token | 质量 69.57 | 可交易性 87.33 | 风险 低
+- Senator Lummis Introduces HOLD Act | 质量 79.93 | 可交易性 100.00 | 风险 低
+- Alleged TWO Token Launch | 质量 78.25 | 可交易性 100.00 | 风险 低
+- Liang Jietai's Cousin GoFundMe Campaign | 质量 77.75 | 可交易性 100.00 | 风险 低
+- Advay Launches Two Strangers Site | 质量 77.73 | 可交易性 100.00 | 风险 低
+- USOV | 质量 77.05 | 可交易性 100.00 | 风险 低
+- CZ on CCTV: Unity is Strength | 质量 74.93 | 可交易性 99.44 | 风险 低
+- UNITED GOLD RESERVE | 质量 74.47 | 可交易性 100.00 | 风险 低
+- CZ Honors Liang Jie Cai | 质量 74.03 | 可交易性 100.00 | 风险 低
+- Alleged TwoStrangers Meme Token | 质量 72.95 | 可交易性 84.11 | 风险 低
+- Henry 🐂🀄️ Discusses Cupsey Token | 质量 72.38 | 可交易性 91.11 | 风险 低
 
 ## 伪叙事风险
 
 - Asian Lives Matter Protest | 风险 54.14 | 原因：流动性偏薄、近 1 小时净流入转负
-- Liang Jietai's Cousin GoFundMe Campaign | 风险 48.94 | 原因：流动性偏薄
-- Alleged bullieve Token | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- CZ Honors Liang Jie Cai | 风险 51.82 | 原因：流动性偏薄
+- CZ Donated $20k | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- 首创全球公排系统羊年最火IP | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- UNITED GOLD RESERVE | 风险 43.28 | 原因：流动性偏薄
+- Henry 🐂🀄️ Discusses Cupsey Token | 风险 43.28 | 原因：流动性偏薄
 
 ## 信号台
 
-- ALM | BSC | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
-- 小蚂蚁 | BSC | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
+- ALM | BSC | 看多 | 新鲜度 100.00 | Liang Jietai's Cousin GoFundMe Campaign
+- PETERLITE | Solana | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
 - bro | Solana | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
 - P=NIS | Solana | 看多 | 新鲜度 95.10 | 暂无直接叙事映射
+- SPARK | BSC | 看多 | 新鲜度 79.58 | 暂无直接叙事映射
 - 4Gacha | BSC | 看多 | 新鲜度 71.12 | 暂无直接叙事映射
 - ALM | BSC | 看多 | 新鲜度 66.20 | Asian Lives Matter Protest
 - BITCOINER | Solana | 看多 | 新鲜度 65.42 | 暂无直接叙事映射
 - FISTGEN | BSC | 看多 | 新鲜度 57.81 | 暂无直接叙事映射
-- WBTC | Solana | 看多 | 新鲜度 55.92 | 暂无直接叙事映射
-- FISTKING | BSC | 看多 | 新鲜度 54.30 | 暂无直接叙事映射
+- WBTC | Solana | 看多 | 新鲜度 57.53 | 暂无直接叙事映射
 
 ## 官方催化
 
+- [Binance Will Support Cypherpunk Technologies (CYPH) 1-for-10 Reverse Stock Split via bStocks](https://www.binance.com/zh-CN/support/announcement/detail/c1772bbe1c894676848286c854ce89f8)
+  - This is a general announcement. Products and services referred to here may not be available in your region. bStocks are offered through an Approved Prospectus in the ADGM and are not offered in any other jurisdiction.&n…
+- [Binance Futures Will Adjust The Contract Size of USDⓈ-Margined CYPHUSDT Perpetual Contract (2026-12-11)](https://www.binance.com/zh-CN/support/announcement/detail/d7a62e6433ef42158d4ada6648c3ba3d)
+  - Fellow Binancians, Binance Futures will adjust the Contract Size of USDⓈ-Margined CYPHUSDT Perpetual Contract commencing at 2026-12-11 01:00 (UTC) due to reverse share splits of the Underlying Asset Issuer’s issued and…
+- [Binance VIP: Climb VIP Tiers for a Chance to Play Golf With A Pro in Dubai](https://www.binance.com/zh-CN/support/announcement/detail/a8199869afcb4498bdee473ba2587464)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancians, Binance is launching a VIP tier-up campaign for eligible Regular…
+- [Spot Trading Tournament Season 15: Trade to Share Up to 8,000,000 SENT Token Vouchers](https://www.binance.com/zh-CN/support/announcement/detail/42161ade98b0410aa927ec09f984810a)
+  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Disclaimer: This is not available for users in the EEA. Fellow Binancians, Binance…
+- [Binance Expands Cross-Border Transfers Across Africa with Send Money via Crypto](https://www.binance.com/zh-CN/support/announcement/detail/671d5b11675f446b871960f7423a8521)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is excited to expand its cross-border transfer cap…
 - [The On-Chain Trade & Win Campaign Season 8: Now Accessible on Binance Wallet With $100,000 Worth of Rewards](https://www.binance.com/zh-CN/support/announcement/detail/71bf973bdbe342b287a2c2e9a3299deb)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, The On-Chain Trade &amp; Win Campaign Season 8 is now avai…
-- [Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-09)](https://www.binance.com/zh-CN/support/announcement/detail/f9f1ad60297c42bd8e01fe35ba4b536a)
-  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region.&nbsp; Fellow Binancians,&nbsp; &nbsp; Binance Earn presents to you new offers that…
-- [Africa Mobile Money Buy Crypto — Enjoy Zero Fee this Year-End](https://www.binance.com/zh-CN/support/announcement/detail/dac02c6618d94057b46cceb12199a949)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Binance is launching a year-end zero fee campaign for eligible users in select African marke…
-- [Introducing Strategy Hub on Binance AI Pro](https://www.binance.com/zh-CN/support/announcement/detail/03177aaff93747d1ab3bcb61cfc45c13)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancians, Binance is excited to announce the launch of Strategy Hub on Bin…
-- [Binance Alpha Trading Competition: Trade Billions Network (BILL) and Share $200K Worth of Rewards (2026-12-08)](https://www.binance.com/zh-CN/support/announcement/detail/f15413555fda493e897364e5082fabb7)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians,&nbsp; Binance Wallet is excited to launch the Billions Net…
 - [Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09](https://www.binance.com/zh-CN/support/announcement/detail/f06c83e4cb8c49b49920120335584004)
   - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region.&nbsp; Disclaimer: bStocks are offered through an Approved Prospectus in the ADGM an…
 - [Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09](https://www.binance.com/zh-CN/support/announcement/detail/153f84a0fadc4700aa48f1725ad164f9)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, To expand the list of trading choices offered on Binance S…
-- [Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-09)](https://www.binance.com/zh-CN/support/announcement/detail/09f67956f86949e886ab5f0d56c70050)
-  - This is a general Binance Exchange Notice. Products and services referred to here may not be available in your region. Fellow Binancians, In order to increase market liquidity and improve users’ trading experience, Bina…
 - [Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)](https://www.binance.com/zh-CN/support/announcement/detail/13229760a8d2412eb063f6005c3229f8)
   - This is a general Binance Exchange Notice and a Notice for the purposes of the Clearing Rules . Products and services referred to here may not be available in your region. Fellow Binancians, To expand the list of tradin…
 
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：UNITED GOLD RESERVE（Solana，分数 85.77）
-2. 共振最强代币：PUMP（Solana，共振 78.75）
-3. 记忆层变化：UNITED GOLD RESERVE 当前为“新出现”
-4. 最新官方催化：The On-Chain Trade & Win Campaign Season 8: Now Accessible on Binance Wallet With $100,000 Worth of Rewards
+1. 当前最强叙事：Alleged TWO Token Launch（Solana，分数 85.22）
+2. 共振最强代币：STRN（BSC，共振 100.0）
+3. 记忆层变化：Alleged TWO Token Launch 当前为“新出现”
+4. 最新官方催化：Binance Will Support Cypherpunk Technologies (CYPH) 1-for-10 Reverse Stock Split via bStocks
 #Binance #NarrativeOS #OpenClaw
