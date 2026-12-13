@@ -1,103 +1,101 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-12-12T10:37:00.924778+00:00
+- 生成时间：2026-12-13T02:16:45.085407+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
 - 高风险伪叙事：1
 
 ## 今日摘要
 
-- 当前最强叙事是 Heartbeat Alleged Market Maker，所在链为 Solana，叙事强度 86.64。
-- 当前平均叙事强度为 81.6，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 TROLL，来自 Solana，共振分数 100.0。
-- 记忆层显示 Heartbeat Alleged Market Maker 当前处于“新出现”状态。
-- 当前最需要防止误判的叙事是 Calypso AI Agent Viral，伪叙事风险 51.26。
+- 当前最强叙事是 United Oil Fund，所在链为 Solana，叙事强度 88.21。
+- 当前平均叙事强度为 82.28，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 MIHAO，来自 Solana，共振分数 100.0。
+- 记忆层显示 United Oil Exchange 当前处于“新出现”状态。
+- 当前最需要防止误判的叙事是 CZ: Update Your Ledger，伪叙事风险 57.02。
 - 最新官方催化来自 最新活动：South Asia Exclusive Referral Rumble: Invite Friends, Climb the Leaderboard and Share a 15,000 USDC Prize Pool。
 
 ## 叙事雷达
 
-- Heartbeat Alleged Market Maker | Solana | 加速中 | 强度 86.64 | 质量 80.65
+- United Oil Fund | Solana | 降温中 | 强度 88.21 | 质量 78.95
+  - 主题摘要：Multiple tokens named 「UOF」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 100.00 / 确认 4.32 / 脆弱性 0.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Heartbeat Alleged Market Maker | Solana | 加速中 | 强度 86.81 | 质量 81.53
   - 主题摘要：According to Heartbeat's post, Heartbeat claims to have created a market maker that generates significant volume from minimal fees, allegedly copied by a Chinese entity. Heartbeat…
-  - 资金 100.00 / 广度 94.58 / 确认 19.44 / 脆弱性 14.00
+  - 资金 100.00 / 广度 97.50 / 确认 19.44 / 脆弱性 14.00
   - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Alleged Qogecoin Meme | Solana | 降温中 | 强度 86.34 | 质量 78.32
-  - 主题摘要：According to Unchained Maxi's post, Nvidia engineer David Sullins allegedly launched Quantum Doge, an app generating blockchain block art. This information is unverified. Please e…
-  - 资金 100.00 / 广度 99.48 / 确认 7.92 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- United Oil Fund | Solana | 降温中 | 强度 84.27 | 质量 73.49
-  - 主题摘要：Multiple tokens named 「UOF」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 81.80 / 确认 4.32 / 脆弱性 0.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Charity Coin Launch | Solana | 加速中 | 强度 82.55 | 质量 82.12
-  - 主题摘要：According to Leap's post, anyone can launch a Charity Coin to direct fees to the Invest America Fund (Trump Accounts). The post claims @altcap is matching the first $1 million con…
-  - 资金 100.00 / 广度 100.00 / 确认 18.72 / 脆弱性 24.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- UOF | Solana | 降温中 | 强度 82.05 | 质量 72.10
-  - 主题摘要：Multiple tokens named 「UOF」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 90.87 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Xiao Tiancai Shares Sheep Year Red Packet Meme | BSC | 加速中 | 强度 81.59 | 质量 77.20
-  - 主题摘要：According to 小天才冲冲冲（中国人能飞版）'s post, the user shared a Meme image designed for the Year of the Sheep red packet, featuring the pun 'I sheep you' (羊你啊) and 'Sheep for you' (羊four yo…
-  - 资金 100.00 / 广度 83.61 / 确认 18.72 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- UOX | Solana | 降温中 | 强度 81.20 | 质量 70.57
+- United Oil Exchange | Solana | 降温中 | 强度 85.44 | 质量 75.34
   - 主题摘要：Multiple tokens named 「UOX」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 72.07 / 确认 4.32 / 脆弱性 14.00
+  - 资金 100.00 / 广度 87.96 / 确认 4.32 / 脆弱性 0.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Uncertain:Elsharnoub Questions Binance OpenSea Collab | BSC | 加速中 | 强度 80.02 | 质量 79.90
-  - 主题摘要：According to 魔丸's post, the author questions whether the new character in the Binance and OpenSea co-branded blind box is authentic. The post references an OpenSea announcement re…
-  - 资金 100.00 / 广度 93.61 / 确认 18.72 / 脆弱性 24.00
+- Xiao Tiancai Shares Sheep Year Red Packet Meme | BSC | 加速中 | 强度 83.54 | 质量 79.96
+  - 主题摘要：According to 小天才冲冲冲（中国人能飞版）'s post, the user shared a Meme image featuring a design for a Sheep Year red packet, incorporating the pun 'I sheep you' (I love you). The post express…
+  - 资金 100.00 / 广度 90.18 / 确认 22.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- 吉羊羊 | BSC | 降温中 | 强度 78.08 | 质量 72.15
+- NBR | Solana | 降温中 | 强度 83.54 | 质量 73.53
+  - 主题摘要：Multiple tokens named 「NBR」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 81.92 / 确认 4.32 / 脆弱性 0.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Anticipate Launches Memecoin Leverage Platform | Solana | 降温中 | 强度 79.92 | 质量 71.33
+  - 主题摘要：According to Anticipate's post, the platform introduces a mechanism allowing users to trade any memecoin with up to 10x leverage using $ANTICIPATE as margin. The system features a…
+  - 资金 100.00 / 广度 74.61 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Alleged Concentric Token Launch | Solana | 加速中 | 强度 79.16 | 质量 80.71
+  - 主题摘要：According to Opus's post, the developer @lumpenspace allegedly launched a token named Concentric, described as a Discord-based ARG involving LLM Agents. The post claims the projec…
+  - 资金 97.00 / 广度 94.79 / 确认 19.44 / 脆弱性 24.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- OpenAI Launches GPT-6.3 Astra | Solana | 点火期 | 强度 77.96 | 质量 76.99
+  - 主题摘要：According to OpenAI's post, the organization has launched GPT-6.3 Astra, an AI model capable of end-to-end coding and visual design. The update enhances professional collaboration…
+  - 资金 100.00 / 广度 95.95 / 确认 7.92 / 脆弱性 14.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- 币安股票 | BSC | 加速中 | 强度 77.62 | 质量 68.77
+  - 主题摘要：Multiple tokens named 「币安股票」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 55.51 / 确认 18.72 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- UOX | Solana | 降温中 | 强度 77.19 | 质量 65.75
+  - 主题摘要：Multiple tokens named 「UOX」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 67.22 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- CZ: Update Your Ledger | BSC | 点火期 | 强度 75.83 | 质量 76.35
+  - 主题摘要：Binance CEO CZ replies to Ledger's security announcement, urging users to update firmware. This interaction highlights the critical role of hardware wallets in crypto security and…
+  - 资金 100.00 / 广度 91.32 / 确认 4.32 / 脆弱性 24.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- 吉羊羊 | BSC | 降温中 | 强度 73.26 | 质量 59.70
   - 主题摘要：Lucky Sheep Meme, Chinese Zodiac Symbol, Prosperity Theme
-  - 资金 100.00 / 广度 74.70 / 确认 7.92 / 脆弱性 24.00
+  - 资金 100.00 / 广度 76.09 / 确认 7.92 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- AI Meme Bear Search | Solana | 降温中 | 强度 76.93 | 质量 66.64
-  - 主题摘要：According to South Asia Index's post, an AI-generated image of a bear triggered a three-day search operation by Pakistani wildlife rangers and police in Liaquat Pur. The incident…
-  - 资金 100.00 / 广度 73.25 / 确认 4.32 / 脆弱性 10.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Uncertain:Ray Youssef Accuses CZ of Charity Fraud | BSC | 点火期 | 强度 75.83 | 质量 72.24
-  - 主题摘要：According to Ray Youssef's post, he claims that CZ failed to donate any funds to the Built With Bitcoin Foundation despite a six-month collaboration, while Ray Youssef personally…
-  - 资金 100.00 / 广度 85.26 / 确认 11.52 / 脆弱性 14.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Calypso AI Agent Viral | Solana | 点火期 | 强度 72.83 | 质量 73.91
-  - 主题摘要：According to Chief's post, an X account named Calypso (@claudeligula) is active as an AI Agent, attracting followers from Tim Sweeney and tech employees. The post claims the token…
-  - 资金 91.88 / 广度 99.40 / 确认 11.52 / 脆弱性 24.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- bscsolrh Discusses Lazy Goat IP | BSC | 降温中 | 强度 72.34 | 质量 61.10
-  - 主题摘要：According to 暴富🔶 BNB's post, the author analyzes the cultural resonance of the 'Lazy Goat' character, describing it as a symbol of relaxation for modern youth. The post highlights…
-  - 资金 100.00 / 广度 67.47 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Uncertain:Four.meme Alleged Donation to Liang Jiecai's Family | BSC | 降温中 | 强度 72.12 | 质量 65.33
-  - 主题摘要：According to Four.meme-華語's post, Four.meme is in discussions with Binance Charity to donate all revenue for the month to the family of Liang Jiecai. This information is unverifie…
-  - 资金 100.00 / 广度 72.56 / 确认 4.32 / 脆弱性 24.00
+- Uncertain:Elsharnoub Questions Binance OpenSea Collab | BSC | 加速中 | 强度 69.99 | 质量 67.54
+  - 主题摘要：According to 魔丸's post, the author questions whether the new character in the Binance and OpenSea co-branded blind box is authentic. The post references an OpenSea announcement re…
+  - 资金 100.00 / 广度 87.17 / 确认 18.72 / 脆弱性 24.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- VIRUS | BSC | 降温中 | 强度 69.59 | 质量 57.18
+  - 主题摘要：Multiple tokens named 「VIRUS」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 72.89 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
 
 ## 轮动地图
 
-- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 81.6，其中已确认叙事 0 个。
-- Heartbeat Alleged Market Maker 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
-- Alleged Qogecoin Meme 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
+- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 82.28，其中已确认叙事 0 个。
+- Alleged Concentric Token Launch 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
+- United Oil Fund 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
-- Alleged Charity Coin Launch | 质量 82.12 | 可交易性 100.00 | 风险 低
-- Heartbeat Alleged Market Maker | 质量 80.65 | 可交易性 100.00 | 风险 低
-- Uncertain:Elsharnoub Questions Binance OpenSea Collab | 质量 79.90 | 可交易性 98.99 | 风险 低
-- Alleged Qogecoin Meme | 质量 78.32 | 可交易性 100.00 | 风险 低
-- Xiao Tiancai Shares Sheep Year Red Packet Meme | 质量 77.20 | 可交易性 100.00 | 风险 低
-- Calypso AI Agent Viral | 质量 73.91 | 可交易性 99.01 | 风险 低
-- United Oil Fund | 质量 73.49 | 可交易性 100.00 | 风险 低
-- Uncertain:Ray Youssef Accuses CZ of Charity Fraud | 质量 72.24 | 可交易性 92.46 | 风险 低
-- 吉羊羊 | 质量 72.15 | 可交易性 100.00 | 风险 低
-- UOF | 质量 72.10 | 可交易性 100.00 | 风险 低
+- Heartbeat Alleged Market Maker | 质量 81.53 | 可交易性 100.00 | 风险 低
+- Alleged Concentric Token Launch | 质量 80.71 | 可交易性 100.00 | 风险 低
+- Xiao Tiancai Shares Sheep Year Red Packet Meme | 质量 79.96 | 可交易性 100.00 | 风险 低
+- United Oil Fund | 质量 78.95 | 可交易性 100.00 | 风险 低
+- OpenAI Launches GPT-6.3 Astra | 质量 76.99 | 可交易性 98.80 | 风险 低
+- CZ: Update Your Ledger | 质量 76.35 | 可交易性 100.00 | 风险 低
+- United Oil Exchange | 质量 75.34 | 可交易性 100.00 | 风险 低
+- NBR | 质量 73.53 | 可交易性 100.00 | 风险 低
+- Anticipate Launches Memecoin Leverage Platform | 质量 71.33 | 可交易性 100.00 | 风险 低
+- 币安股票 | 质量 68.77 | 可交易性 100.00 | 风险 低
 
 ## 伪叙事风险
 
-- Calypso AI Agent Viral | 风险 51.26 | 原因：流动性偏薄、近 1 小时净流入转负
-- Uncertain:Ray Youssef Accuses CZ of Charity Fraud | 风险 46.06 | 原因：流动性偏薄
-- Uncertain:Four.meme Alleged Donation to Liang Jiecai's Family | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- 吉羊羊 | 风险 42.14 | 原因：流动性偏薄、近 1 小时净流入转负
+- CZ: Update Your Ledger | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- OpenAI Launches GPT-6.3 Astra | 风险 48.94 | 原因：流动性偏薄
 
 ## 信号台
 
@@ -136,8 +134,8 @@
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：Heartbeat Alleged Market Maker（Solana，分数 86.64）
-2. 共振最强代币：TROLL（Solana，共振 100.0）
-3. 记忆层变化：Heartbeat Alleged Market Maker 当前为“新出现”
+1. 当前最强叙事：United Oil Fund（Solana，分数 88.21）
+2. 共振最强代币：MIHAO（Solana，共振 100.0）
+3. 记忆层变化：United Oil Exchange 当前为“新出现”
 4. 最新官方催化：South Asia Exclusive Referral Rumble: Invite Friends, Climb the Leaderboard and Share a 15,000 USDC Prize Pool
 #Binance #NarrativeOS #OpenClaw
