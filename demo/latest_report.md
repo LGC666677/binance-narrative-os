@@ -1,107 +1,110 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-12-19T20:22:08.024215+00:00
+- 生成时间：2026-12-19T23:12:52.487472+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
-- 高风险伪叙事：1
+- 高风险伪叙事：2
 
 ## 今日摘要
 
-- 当前最强叙事是 MGGA Linked to Pop Mart Concept，所在链为 BSC，叙事强度 85.18。
-- 当前平均叙事强度为 75.7，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 ZEC，来自 Solana，共振分数 100.0。
-- 记忆层显示 SixM GTA 6 RP Server Promotion 当前处于“新出现”状态。
-- 当前最需要防止误判的叙事是 🛡️，伪叙事风险 57.02。
+- 当前最强叙事是 Teneo Protocol，所在链为 Solana，叙事强度 86.38。
+- 当前平均叙事强度为 77.03，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 NIO，来自 Solana，共振分数 100.0。
+- 记忆层显示 Christmas One Week Away 当前处于“新出现”状态。
+- 当前最需要防止误判的叙事是 Catility，伪叙事风险 57.02。
 - 最新官方催化来自 币安最新公告：Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)。
 
 ## 叙事雷达
 
-- MGGA Linked to Pop Mart Concept | BSC | 降温中 | 强度 85.18 | 质量 78.95
-  - 主题摘要：Multiple tokens named 「善绵绵」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 100.00 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- SixM GTA 6 RP Server Promotion | Solana | 加速中 | 强度 85.02 | 质量 79.24
-  - 主题摘要：According to bird's post, SixM Online has launched as a free GTA 6 roleplay server platform featuring custom mods, claiming over 10,000 launcher downloads and 400+ servers with ac…
-  - 资金 100.00 / 广度 93.04 / 确认 18.72 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- 美绵绵祥绵绵善绵绵 | BSC | 降温中 | 强度 84.43 | 质量 78.95
-  - 主题摘要：Multiple tokens named 「善绵绵」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 100.00 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Teneo Protocol | Solana | 降温中 | 强度 84.10 | 质量 74.25
+- Teneo Protocol | Solana | 加速中 | 强度 86.38 | 质量 76.61
   - 主题摘要：TENEO represents Teneo Protocol, an AI-driven platform focused on democratizing access to the open web. Backed by RockawayX, Borderless Capital, and Gen Venture Capital, it aims t…
-  - 资金 100.00 / 广度 81.68 / 确认 7.92 / 脆弱性 14.00
+  - 资金 100.00 / 广度 81.64 / 确认 18.72 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- SixM GTA 6 RP Server Promotion | Solana | 加速中 | 强度 85.23 | 质量 78.54
+  - 主题摘要：Multiple tokens named 「SixM」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 92.88 / 确认 19.44 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Christmas One Week Away | Solana | 降温中 | 强度 84.32 | 质量 75.19
+  - 主题摘要：According to Pop Base's post, Christmas is officially one week away. Multiple cryptocurrency tokens with Christmas-themed names and symbols have emerged, including $WEEK, Christma…
+  - 资金 100.00 / 广度 91.42 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- MGGA Linked to Pop Mart Concept | BSC | 降温中 | 强度 82.62 | 质量 76.84
+  - 主题摘要：According to MGGA's post, MGGA claimed to be the only token related to Pop Mart (泡泡玛特), sharing a CCTV news article link as supporting evidence. The specific connection between MG…
+  - 资金 100.00 / 广度 100.00 / 确认 4.32 / 脆弱性 24.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- 美绵绵祥绵绵善绵绵 | BSC | 降温中 | 强度 82.44 | 质量 77.61
+  - 主题摘要：Multiple tokens named 「善绵绵」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 100.00 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
 - GORF | Solana | 降温中 | 强度 82.31 | 质量 71.11
   - 主题摘要：GORF is a meme token inspired by the viral 'Gorilla' internet meme. The logo features a gorilla silhouette against a golden background, reflecting its playful nature. Launched on…
   - 资金 100.00 / 广度 73.88 / 确认 4.32 / 脆弱性 0.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Anthropic's New Mascot AnTT and RATTLE | Solana | 加速中 | 强度 81.59 | 质量 78.19
-  - 主题摘要：According to Garphuy's post, a meme token named $RATTLE was allegedly launched, themed around the concept of 'rat + turtle = rattle' in connection with Anthropic's upcoming 'Rattl…
-  - 资金 100.00 / 广度 89.64 / 确认 19.44 / 脆弱性 24.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- LLM Inscribed on Litecoin via Ordinals | Solana | 加速中 | 强度 80.61 | 质量 69.59
-  - 主题摘要：According to os's post, Noshi inscribed a 596 million parameter language model (Qwen3 0.6B Heretic) on Litecoin using Ordinals, with parameters distributed across 1,000 collectibl…
-  - 资金 100.00 / 广度 85.78 / 确认 19.44 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Yann LeCun RTs Banthropic Meme | Solana | 点火期 | 强度 79.57 | 质量 77.60
-  - 主题摘要：According to Yann LeCun's post, he retweeted content from Banthropic, a satirical account that humorously claims to make AI safe by preventing anyone from using it, stating that e…
-  - 资金 100.00 / 广度 90.21 / 确认 11.52 / 脆弱性 14.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Pump.fun Launches Bulk Wallet Tracking | Solana | 降温中 | 强度 77.69 | 质量 66.69
-  - 主题摘要：According to Pump.fun's post, the platform has introduced a new feature allowing users to bulk import up to 1,000 tracked wallets at once and receive alerts when those wallets exe…
-  - 资金 100.00 / 广度 83.80 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- SixM Token Linked to GTA Server | Solana | 加速中 | 强度 77.51 | 质量 67.63
+- SixM Token Linked to GTA Server | Solana | 加速中 | 强度 79.09 | 质量 69.10
   - 主题摘要：According to bird's post, SixM is a crypto project linked to a GTA VI online multiplayer server inspired by FiveM, featuring custom mods, voice chat, and custom missions. The proj…
-  - 资金 100.00 / 广度 79.36 / 确认 18.72 / 脆弱性 14.00
+  - 资金 100.00 / 广度 81.27 / 确认 19.44 / 脆弱性 14.00
   - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- 🛡️ | BSC | 点火期 | 强度 73.61 | 质量 71.54
-  - 主题摘要：Multiple tokens named 「🛡️」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 84.97 / 确认 4.32 / 脆弱性 24.00
+- Yann LeCun RTs Banthropic Meme | Solana | 点火期 | 强度 78.03 | 质量 77.61
+  - 主题摘要：According to Yann LeCun's post, he retweeted content from Banthropic, a satirical account that humorously claims to make AI safe by preventing anyone from using it, stating that e…
+  - 资金 100.00 / 广度 90.25 / 确认 11.52 / 脆弱性 14.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Post Quantum Changpeng Zhao | BSC | 降温中 | 强度 70.89 | 质量 62.32
+- Catility | Solana | 点火期 | 强度 77.07 | 质量 74.83
+  - 主题摘要：Multiple tokens named 「CATILITY」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 86.26 / 确认 4.32 / 脆弱性 24.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- 🛡️ | BSC | 点火期 | 强度 76.57 | 质量 72.07
+  - 主题摘要：Multiple tokens named 「🛡️」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 85.05 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- 币安股票 | BSC | 降温中 | 强度 76.10 | 质量 67.13
+  - 主题摘要：Multiple tokens named 「币安股票」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 60.60 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- National Oil Fund | Solana | 降温中 | 强度 75.89 | 质量 66.13
+  - 主题摘要：NOF (National Oil Fund) token represents the tokenization of oil reserves, inspired by Saudi Arabia's National Oil Fund. The logo features a golden oil derrick emblem, reflecting…
+  - 资金 100.00 / 广度 57.25 / 确认 4.32 / 脆弱性 0.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Post Quantum Changpeng Zhao | BSC | 降温中 | 强度 73.21 | 质量 65.45
   - 主题摘要：CZ announced that BNB Chain is progressing toward post-quantum technology, sharing that a demo of an open-source post-quantum wallet is ready and a testnet is expected soon. The d…
-  - 资金 100.00 / 广度 85.96 / 确认 4.32 / 脆弱性 24.00
+  - 资金 100.00 / 广度 85.89 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged '你放羊过来' New Year Meme | BSC | 降温中 | 强度 70.06 | 质量 63.31
-  - 主题摘要：According to 小天才冲冲冲（中国人能飞版）'s post, the phrase 「你放羊过来」 has become a popular New Year's crossover meme, with many users creating derivative content referencing the classic line 「我踏…
-  - 资金 100.00 / 广度 82.60 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Uncertain:Alleged 0xAlbert Coin Launch | BSC | 降温中 | 强度 70.02 | 质量 67.58
-  - 主题摘要：According to 0xAlbert's post, the individual hinted at the potential launch of a new token with the statement 'time for my coin?'. Multiple tokens named AlbertMacGloan (ALBERT) ar…
-  - 资金 100.00 / 广度 95.67 / 确认 4.32 / 脆弱性 14.00
+- Murong Xuecun Shares Hitchens' View on Life and Death | BSC | 降温中 | 强度 71.23 | 质量 61.55
+  - 主题摘要：According to Murong Xuecun慕容雪村's post, the author shared a passage from Christopher Hitchens presenting an atheist's perspective on life and death. The passage argues that life's…
+  - 资金 100.00 / 广度 86.43 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
 
 ## 轮动地图
 
-- BSC 正在承接最密集的叙事集合: 当前平均叙事强度为 75.7，其中已确认叙事 0 个。
-- SixM GTA 6 RP Server Promotion 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
-- MGGA Linked to Pop Mart Concept 需要防止叙事惯性误判: BSC 上该叙事已经边际转弱，不能再只看过去热度。
+- BSC 正在承接最密集的叙事集合: 当前平均叙事强度为 77.03，其中已确认叙事 0 个。
+- Catility 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
+- Christmas One Week Away 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
-- SixM GTA 6 RP Server Promotion | 质量 79.24 | 可交易性 97.38 | 风险 低
-- MGGA Linked to Pop Mart Concept | 质量 78.95 | 可交易性 100.00 | 风险 低
-- 美绵绵祥绵绵善绵绵 | 质量 78.95 | 可交易性 100.00 | 风险 低
-- Anthropic's New Mascot AnTT and RATTLE | 质量 78.19 | 可交易性 96.73 | 风险 低
-- Yann LeCun RTs Banthropic Meme | 质量 77.60 | 可交易性 100.00 | 风险 低
-- Teneo Protocol | 质量 74.25 | 可交易性 100.00 | 风险 低
-- 🛡️ | 质量 71.54 | 可交易性 90.70 | 风险 低
+- SixM GTA 6 RP Server Promotion | 质量 78.54 | 可交易性 94.68 | 风险 低
+- 美绵绵祥绵绵善绵绵 | 质量 77.61 | 可交易性 100.00 | 风险 低
+- Yann LeCun RTs Banthropic Meme | 质量 77.61 | 可交易性 100.00 | 风险 低
+- MGGA Linked to Pop Mart Concept | 质量 76.84 | 可交易性 100.00 | 风险 低
+- Teneo Protocol | 质量 76.61 | 可交易性 100.00 | 风险 低
+- Christmas One Week Away | 质量 75.19 | 可交易性 99.32 | 风险 低
+- Catility | 质量 74.83 | 可交易性 100.00 | 风险 低
+- 🛡️ | 质量 72.07 | 可交易性 92.03 | 风险 低
 - GORF | 质量 71.11 | 可交易性 100.00 | 风险 低
-- LLM Inscribed on Litecoin via Ordinals | 质量 69.59 | 可交易性 71.94 | 风险 低
-- SixM Token Linked to GTA Server | 质量 67.63 | 可交易性 72.33 | 风险 低
+- SixM Token Linked to GTA Server | 质量 69.10 | 可交易性 74.80 | 风险 低
 
 ## 伪叙事风险
 
-- 🛡️ | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- Catility | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- 🛡️ | 风险 51.82 | 原因：流动性偏薄
 - Yann LeCun RTs Banthropic Meme | 风险 46.06 | 原因：流动性偏薄
+- MGGA Linked to Pop Mart Concept | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- 美绵绵祥绵绵善绵绵 | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
 - Post Quantum Changpeng Zhao | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
 
 ## 信号台
 
 - 善绵绵 | BSC | 看多 | 新鲜度 100.00 | MGGA Linked to Pop Mart Concept / 美绵绵祥绵绵善绵绵
-- 美祥善 | BSC | 看多 | 新鲜度 100.00 | Uncertain:Alleged 0xAlbert Coin Launch
+- 美祥善 | BSC | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
 - 牛回 | BSC | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
 - STEVE | Solana | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
 - WEIGHTS | Solana | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
@@ -135,8 +138,8 @@
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：MGGA Linked to Pop Mart Concept（BSC，分数 85.18）
-2. 共振最强代币：ZEC（Solana，共振 100.0）
-3. 记忆层变化：SixM GTA 6 RP Server Promotion 当前为“新出现”
+1. 当前最强叙事：Teneo Protocol（Solana，分数 86.38）
+2. 共振最强代币：NIO（Solana，共振 100.0）
+3. 记忆层变化：Christmas One Week Away 当前为“新出现”
 4. 最新官方催化：Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)
 #Binance #NarrativeOS #OpenClaw
