@@ -1,105 +1,102 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-12-19T06:43:00.804251+00:00
+- 生成时间：2026-12-19T12:46:13.067447+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
-- 高风险伪叙事：3
+- 高风险伪叙事：2
 
 ## 今日摘要
 
-- 当前最强叙事是 United States Federal Fund，所在链为 Solana，叙事强度 88.02。
-- 当前平均叙事强度为 81.52，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 SPCX，来自 Solana，共振分数 100.0。
-- 记忆层显示 Alleged RTM Meme Token Launch 当前处于“新出现”状态。
-- 当前最需要防止误判的叙事是 MGGA Linked to Pop Mart Concept，伪叙事风险 57.02。
+- 当前最强叙事是 USFF，所在链为 Solana，叙事强度 89.92。
+- 当前平均叙事强度为 85.19，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 PNUT，来自 Solana，共振分数 100.0。
+- 记忆层显示 MGGA Linked to Pop Mart Concept 当前处于“强化”状态。
+- 当前最需要防止误判的叙事是 BNB Chain Privacy Max，伪叙事风险 57.02。
 - 最新官方催化来自 币安最新公告：Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)。
 
 ## 叙事雷达
 
-- United States Federal Fund | Solana | 降温中 | 强度 88.02 | 质量 78.70
+- USFF | Solana | 降温中 | 强度 89.92 | 质量 80.53
+  - 主题摘要：According to Zack _Zeus's post, the individual claimed to have exclusively highlighted the USFF token to their Telegram community when it reached a market cap of $8.4 million. The…
+  - 资金 100.00 / 广度 100.00 / 确认 11.52 / 脆弱性 0.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- United States Federal Fund | Solana | 降温中 | 强度 88.00 | 质量 78.70
   - 主题摘要：USFF token draws inspiration from the U.S. Federal Reserve System, featuring a logo resembling the Federal Reserve seal. The token's name directly references 'United States Federa…
-  - 资金 100.00 / 广度 99.18 / 确认 4.32 / 脆弱性 0.00
+  - 资金 100.00 / 广度 99.17 / 确认 4.32 / 脆弱性 0.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- USFF | Solana | 降温中 | 强度 87.49 | 质量 79.33
-  - 主题摘要：USFF token draws inspiration from the U.S. Federal Reserve System, featuring a logo resembling a gold coin with a portrait. The token's name directly references 'United States Fed…
-  - 资金 100.00 / 广度 93.36 / 确认 15.12 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged RTM Meme Token Launch | Solana | 加速中 | 强度 83.01 | 质量 83.72
-  - 主题摘要：According to Bonder's post, a new initiative called RTM (ReturnToMemes) has been launched, claiming to develop technology that floods new trading pairs with OG meme tokens such as…
-  - 资金 100.00 / 广度 100.00 / 确认 26.00 / 脆弱性 14.00
+- Anthropic's New Mascot AnTT and RATTLE | Solana | 加速中 | 强度 85.59 | 质量 79.16
+  - 主题摘要：According to Garphuy's post, a meme token named $RATTLE was allegedly launched, themed around a 'rat + turtle = rattle' concept tied to Anthropic's trending topic 'Rattle'. The po…
+  - 资金 100.00 / 广度 89.60 / 确认 19.44 / 脆弱性 14.00
   - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- GTFS | Solana | 降温中 | 强度 80.68 | 质量 71.60
-  - 主题摘要：Multiple tokens named 「GTFS」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 73.84 / 确认 11.52 / 脆弱性 20.55
+- Folio | Solana | 降温中 | 强度 85.02 | 质量 75.92
+  - 主题摘要：FOLIO is a brokerage app designed to simplify financial transactions through blockchain technology. The minimalist logo features a stylized 'F' on a green background, reflecting i…
+  - 资金 100.00 / 广度 87.25 / 确认 7.92 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- xpayllc | Solana | 降温中 | 强度 79.81 | 质量 68.41
-  - 主题摘要：XPAY powers a payment layer for AI agents and APIs, enabling pay-per-request transactions in USDC without accounts or API keys. The logo features a stylized 'X' design, reflecting…
-  - 资金 100.00 / 广度 64.87 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Variational | Solana | 降温中 | 强度 79.18 | 质量 66.74
-  - 主题摘要：Multiple tokens named 「VAR」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 96.46 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Post Quantum Changpeng Zhao | BSC | 降温中 | 强度 77.49 | 质量 68.61
-  - 主题摘要：CZ announced that BNB Chain is progressing toward post-quantum technology, sharing that a demo of an open-source post-quantum wallet is ready and a testnet is expected soon. The d…
-  - 资金 100.00 / 广度 86.02 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- 美绵绵祥绵绵善绵绵 | BSC | 点火期 | 强度 77.24 | 质量 73.29
+- 美绵绵祥绵绵善绵绵 | BSC | 降温中 | 强度 84.10 | 质量 78.95
   - 主题摘要：Multiple tokens named 「善绵绵」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
   - 资金 100.00 / 广度 100.00 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Effective Optimism | Solana | 降温中 | 强度 77.05 | 质量 65.20
-  - 主题摘要：Multiple tokens named 「e/opt」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 92.42 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- United Oil Exchange | Solana | 降温中 | 强度 76.94 | 质量 66.55
-  - 主题摘要：UOX (United Oil Exchange) represents a decentralized platform focused on oil trading. The logo features a globe with an oil drop, symbolizing global energy exchange. The project a…
-  - 资金 100.00 / 广度 58.66 / 确认 4.32 / 脆弱性 0.00
+- All Roads Lead to Solana | Solana | 降温中 | 强度 84.02 | 质量 81.24
+  - 主题摘要：Solana's official account endorsed the popular slogan 'All Roads Lead to Solana' by replying to a Luminaries tweet with the same phrase, reinforcing Solana's positioning as the ul…
+  - 资金 100.00 / 广度 100.00 / 确认 15.12 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged '你放羊过来' New Year Meme | BSC | 降温中 | 强度 75.66 | 质量 71.22
-  - 主题摘要：According to 小天才冲冲冲（中国人能飞版）'s post, the phrase 「你放羊过来」 is being widely used as a New Year's countdown meme and secondary creative content, drawing comparisons to the previous vira…
-  - 资金 100.00 / 广度 83.86 / 确认 4.32 / 脆弱性 24.00
+- xpayllc | Solana | 降温中 | 强度 83.59 | 质量 73.27
+  - 主题摘要：XPAY powers a payment layer for AI agents and APIs, enabling pay-per-request transactions in USDC without accounts or API keys. The logo features a stylized 'X' design, reflecting…
+  - 资金 100.00 / 广度 81.08 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- MGGA Linked to Pop Mart Concept | BSC | 点火期 | 强度 72.61 | 质量 68.03
-  - 主题摘要：Multiple tokens named 「善绵绵」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 89.82 / 确认 4.32 / 脆弱性 24.00
+- MGGA Linked to Pop Mart Concept | BSC | 降温中 | 强度 83.22 | 质量 77.12
+  - 主题摘要：According to MGGA's post, MGGA claimed to be the only token related to Pop Mart (泡泡玛特), sharing a CCTV news article link as supporting evidence. The specific connection between MG…
+  - 资金 100.00 / 广度 93.91 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Alleged RTM Meme Token Launch | Solana | 降温中 | 强度 82.98 | 质量 79.57
+  - 主题摘要：According to Bonder's post, a new meme token was launched with a contract address, accompanied by technology designed to flood new trading pairs with OG meme tokens including Trip…
+  - 资金 100.00 / 广度 100.00 / 确认 11.52 / 脆弱性 24.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Santa Rally Market Hope | Solana | 降温中 | 强度 82.40 | 质量 76.59
+  - 主题摘要：According to Financial Times's post, stock markets rose as traders maintained optimism about a potential 'Santa rally,' a seasonal market phenomenon where equity prices tend to in…
+  - 资金 100.00 / 广度 86.84 / 确认 11.52 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Post Quantum Changpeng Zhao | BSC | 降温中 | 强度 78.22 | 质量 68.77
+  - 主题摘要：CZ announced that BNB Chain is progressing toward post-quantum technology, sharing that a demo of an open-source post-quantum wallet is ready and a testnet is expected soon. The d…
+  - 资金 100.00 / 广度 86.44 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- BNB Chain Privacy Max | BSC | 点火期 | 强度 75.47 | 质量 74.64
+  - 主题摘要：BNB Chain published a privacy whitepaper, arguing that paying for a coffee shouldn't expose your salary and spending history. The term 'Privacymaxxing' captures the growing demand…
+  - 资金 100.00 / 广度 92.20 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Goat AI On-Chain Autonomous Trader | BSC | 点火期 | 强度 71.34 | 质量 65.31
-  - 主题摘要：According to goat's post, the GOAT project introduces an AI-powered autonomous trading system for tokens on-chain. Each token launched on the platform is assigned its own AI trade…
-  - 资金 100.00 / 广度 54.53 / 确认 4.32 / 脆弱性 14.00
+- 🛡️ | BSC | 点火期 | 强度 72.53 | 质量 69.79
+  - 主题摘要：Multiple tokens named 「🛡️」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 84.88 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- 守一池清莲净土-聚一群同心家人 | BSC | 降温中 | 强度 71.31 | 质量 65.56
-  - 主题摘要：莲鼎汇 (守一池清莲净土-聚一群同心家人) is a community-focused token inspired by the concept of a pure, serene pond where families gather. It emphasizes unity and collective prosperity through shar…
-  - 资金 100.00 / 广度 55.38 / 确认 4.32 / 脆弱性 24.00
+- Alleged '你放羊过来' New Year Meme | BSC | 降温中 | 强度 71.04 | 质量 65.06
+  - 主题摘要：According to 小天才冲冲冲（中国人能飞版）'s post, the phrase 「你放羊过来」 has become a popular New Year's crossover meme, with many users creating derivative content based on the classic line 「我踏马来了…
+  - 资金 100.00 / 广度 82.60 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
 
 ## 轮动地图
 
-- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 81.52，其中已确认叙事 0 个。
-- Alleged RTM Meme Token Launch 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
-- United States Federal Fund 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
+- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 85.19，其中已确认叙事 0 个。
+- Anthropic's New Mascot AnTT and RATTLE 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
+- USFF 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
-- Alleged RTM Meme Token Launch | 质量 83.72 | 可交易性 100.00 | 风险 低
-- USFF | 质量 79.33 | 可交易性 100.00 | 风险 低
+- All Roads Lead to Solana | 质量 81.24 | 可交易性 99.72 | 风险 低
+- USFF | 质量 80.53 | 可交易性 100.00 | 风险 低
+- Alleged RTM Meme Token Launch | 质量 79.57 | 可交易性 96.80 | 风险 低
+- Anthropic's New Mascot AnTT and RATTLE | 质量 79.16 | 可交易性 100.00 | 风险 低
+- 美绵绵祥绵绵善绵绵 | 质量 78.95 | 可交易性 100.00 | 风险 低
 - United States Federal Fund | 质量 78.70 | 可交易性 100.00 | 风险 低
-- 美绵绵祥绵绵善绵绵 | 质量 73.29 | 可交易性 100.00 | 风险 低
-- GTFS | 质量 71.60 | 可交易性 100.00 | 风险 低
-- Alleged '你放羊过来' New Year Meme | 质量 71.22 | 可交易性 90.36 | 风险 低
-- Post Quantum Changpeng Zhao | 质量 68.61 | 可交易性 82.36 | 风险 低
-- xpayllc | 质量 68.41 | 可交易性 100.00 | 风险 低
-- MGGA Linked to Pop Mart Concept | 质量 68.03 | 可交易性 100.00 | 风险 低
-- Variational | 质量 66.74 | 可交易性 99.93 | 风险 低
+- MGGA Linked to Pop Mart Concept | 质量 77.12 | 可交易性 100.00 | 风险 低
+- Santa Rally Market Hope | 质量 76.59 | 可交易性 100.00 | 风险 低
+- Folio | 质量 75.92 | 可交易性 100.00 | 风险 低
+- BNB Chain Privacy Max | 质量 74.64 | 可交易性 100.00 | 风险 低
 
 ## 伪叙事风险
 
-- MGGA Linked to Pop Mart Concept | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- 美绵绵祥绵绵善绵绵 | 风险 51.82 | 原因：流动性偏薄
-- Goat AI On-Chain Autonomous Trader | 风险 51.82 | 原因：流动性偏薄
-- Effective Optimism | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- BNB Chain Privacy Max | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- 🛡️ | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
 - Alleged '你放羊过来' New Year Meme | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- 守一池清莲净土-聚一群同心家人 | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
 
 ## 信号台
 
@@ -138,8 +135,8 @@
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：United States Federal Fund（Solana，分数 88.02）
-2. 共振最强代币：SPCX（Solana，共振 100.0）
-3. 记忆层变化：Alleged RTM Meme Token Launch 当前为“新出现”
+1. 当前最强叙事：USFF（Solana，分数 89.92）
+2. 共振最强代币：PNUT（Solana，共振 100.0）
+3. 记忆层变化：MGGA Linked to Pop Mart Concept 当前为“强化”
 4. 最新官方催化：Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)
 #Binance #NarrativeOS #OpenClaw
