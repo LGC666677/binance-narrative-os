@@ -1,105 +1,102 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-12-19T23:12:52.487472+00:00
+- 生成时间：2026-12-20T01:53:06.445587+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
-- 高风险伪叙事：2
+- 高风险伪叙事：1
 
 ## 今日摘要
 
-- 当前最强叙事是 Teneo Protocol，所在链为 Solana，叙事强度 86.38。
-- 当前平均叙事强度为 77.03，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 NIO，来自 Solana，共振分数 100.0。
-- 记忆层显示 Christmas One Week Away 当前处于“新出现”状态。
-- 当前最需要防止误判的叙事是 Catility，伪叙事风险 57.02。
+- 当前最强叙事是 MGGA Linked to Pop Mart Concept，所在链为 BSC，叙事强度 86.01。
+- 当前平均叙事强度为 79.05，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 JOB，来自 Solana，共振分数 100.0。
+- 记忆层显示 EUV LITHOGRAPHY 当前处于“新出现”状态。
+- 当前最需要防止误判的叙事是 🛡️，伪叙事风险 57.02。
 - 最新官方催化来自 币安最新公告：Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)。
 
 ## 叙事雷达
 
-- Teneo Protocol | Solana | 加速中 | 强度 86.38 | 质量 76.61
+- MGGA Linked to Pop Mart Concept | BSC | 降温中 | 强度 86.01 | 质量 78.95
+  - 主题摘要：According to MGGA's post, MGGA claimed to be the only token related to Pop Mart (泡泡玛特) and shared a CCTV news article link as supporting evidence. The specific connection between…
+  - 资金 100.00 / 广度 100.00 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Teneo Protocol | Solana | 降温中 | 强度 85.99 | 质量 76.50
   - 主题摘要：TENEO represents Teneo Protocol, an AI-driven platform focused on democratizing access to the open web. Backed by RockawayX, Borderless Capital, and Gen Venture Capital, it aims t…
-  - 资金 100.00 / 广度 81.64 / 确认 18.72 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- SixM GTA 6 RP Server Promotion | Solana | 加速中 | 强度 85.23 | 质量 78.54
-  - 主题摘要：Multiple tokens named 「SixM」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 92.88 / 确认 19.44 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Christmas One Week Away | Solana | 降温中 | 强度 84.32 | 质量 75.19
-  - 主题摘要：According to Pop Base's post, Christmas is officially one week away. Multiple cryptocurrency tokens with Christmas-themed names and symbols have emerged, including $WEEK, Christma…
-  - 资金 100.00 / 广度 91.42 / 确认 4.32 / 脆弱性 14.00
+  - 资金 100.00 / 广度 89.18 / 确认 7.92 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- MGGA Linked to Pop Mart Concept | BSC | 降温中 | 强度 82.62 | 质量 76.84
-  - 主题摘要：According to MGGA's post, MGGA claimed to be the only token related to Pop Mart (泡泡玛特), sharing a CCTV news article link as supporting evidence. The specific connection between MG…
-  - 资金 100.00 / 广度 100.00 / 确认 4.32 / 脆弱性 24.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- 美绵绵祥绵绵善绵绵 | BSC | 降温中 | 强度 82.44 | 质量 77.61
+- 美绵绵祥绵绵善绵绵 | BSC | 降温中 | 强度 85.31 | 质量 78.95
   - 主题摘要：Multiple tokens named 「善绵绵」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 100.00 / 确认 4.32 / 脆弱性 24.00
+  - 资金 100.00 / 广度 100.00 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- GORF | Solana | 降温中 | 强度 82.31 | 质量 71.11
-  - 主题摘要：GORF is a meme token inspired by the viral 'Gorilla' internet meme. The logo features a gorilla silhouette against a golden background, reflecting its playful nature. Launched on…
-  - 资金 100.00 / 广度 73.88 / 确认 4.32 / 脆弱性 0.00
+- Christmas One Week Away | Solana | 降温中 | 强度 85.16 | 质量 76.41
+  - 主题摘要：According to Pop Base's post, Christmas is officially one week away. Multiple cryptocurrency tokens with Christmas-themed names and symbols have emerged, including $WEEK, Christma…
+  - 资金 100.00 / 广度 92.22 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- SixM Token Linked to GTA Server | Solana | 加速中 | 强度 79.09 | 质量 69.10
-  - 主题摘要：According to bird's post, SixM is a crypto project linked to a GTA VI online multiplayer server inspired by FiveM, featuring custom mods, voice chat, and custom missions. The proj…
-  - 资金 100.00 / 广度 81.27 / 确认 19.44 / 脆弱性 14.00
+- EUV LITHOGRAPHY | Solana | 降温中 | 强度 84.65 | 质量 75.89
+  - 主题摘要：Multiple tokens named 「Santa Trump」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 89.79 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Instar | Solana | 加速中 | 强度 82.52 | 质量 78.07
+  - 主题摘要：Multiple tokens named 「INSTAR」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 85.97 / 确认 19.44 / 脆弱性 24.00
   - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Yann LeCun RTs Banthropic Meme | Solana | 点火期 | 强度 78.03 | 质量 77.61
-  - 主题摘要：According to Yann LeCun's post, he retweeted content from Banthropic, a satirical account that humorously claims to make AI safe by preventing anyone from using it, stating that e…
-  - 资金 100.00 / 广度 90.25 / 确认 11.52 / 脆弱性 14.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Catility | Solana | 点火期 | 强度 77.07 | 质量 74.83
-  - 主题摘要：Multiple tokens named 「CATILITY」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 86.26 / 确认 4.32 / 脆弱性 24.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- 🛡️ | BSC | 点火期 | 强度 76.57 | 质量 72.07
-  - 主题摘要：Multiple tokens named 「🛡️」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 85.05 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- 币安股票 | BSC | 降温中 | 强度 76.10 | 质量 67.13
-  - 主题摘要：Multiple tokens named 「币安股票」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 60.60 / 确认 4.32 / 脆弱性 14.00
+- Yann LeCun Endorses 'Declaude' Movement | Solana | 降温中 | 强度 81.26 | 质量 74.05
+  - 主题摘要：According to Beff's post, calls to 'declaude' are spreading across the AI community after Anthropic restricted Claude's ability to assist in developing new AI models. Beff urged f…
+  - 资金 100.00 / 广度 94.19 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- National Oil Fund | Solana | 降温中 | 强度 75.89 | 质量 66.13
-  - 主题摘要：NOF (National Oil Fund) token represents the tokenization of oil reserves, inspired by Saudi Arabia's National Oil Fund. The logo features a golden oil derrick emblem, reflecting…
-  - 资金 100.00 / 广度 57.25 / 确认 4.32 / 脆弱性 0.00
+- Irony of Expensive Camping Gear | Solana | 降温中 | 强度 81.01 | 质量 71.95
+  - 主题摘要：According to Earth's post, spending thousands of dollars on camping equipment to enjoy a simple life is ironic and humorous when carefully considered. The observation highlights t…
+  - 资金 100.00 / 广度 85.81 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Post Quantum Changpeng Zhao | BSC | 降温中 | 强度 73.21 | 质量 65.45
-  - 主题摘要：CZ announced that BNB Chain is progressing toward post-quantum technology, sharing that a demo of an open-source post-quantum wallet is ready and a testnet is expected soon. The d…
-  - 资金 100.00 / 广度 85.89 / 确认 4.32 / 脆弱性 24.00
+- SixM GTA 6 RP Server Promotion | Solana | 加速中 | 强度 80.85 | 质量 78.23
+  - 主题摘要：Multiple tokens named 「SixM」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 92.86 / 确认 18.72 / 脆弱性 24.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Santana | Solana | 降温中 | 强度 80.42 | 质量 75.74
+  - 主题摘要：SANTANA is an anime-themed token featuring a festive AI agent character. Inspired by anime aesthetics, it aims to create a community-driven project centered around anime culture.…
+  - 资金 100.00 / 广度 89.30 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Murong Xuecun Shares Hitchens' View on Life and Death | BSC | 降温中 | 强度 71.23 | 质量 61.55
+- Murong Xuecun Shares Hitchens' View on Life and Death | BSC | 降温中 | 强度 77.94 | 质量 68.41
   - 主题摘要：According to Murong Xuecun慕容雪村's post, the author shared a passage from Christopher Hitchens presenting an atheist's perspective on life and death. The passage argues that life's…
-  - 资金 100.00 / 广度 86.43 / 确认 4.32 / 脆弱性 14.00
+  - 资金 100.00 / 广度 87.30 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Promotion of ZGOAT Token on BSC | BSC | 降温中 | 强度 75.23 | 质量 66.42
+  - 主题摘要：According to whats your card's post, the author shared a Solana contract address and noted that a project had reached nearly 200 million market cap on Solana, suggesting it was su…
+  - 资金 100.00 / 广度 79.57 / 确认 4.32 / 脆弱性 24.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- 🛡️ | BSC | 点火期 | 强度 74.92 | 质量 72.01
+  - 主题摘要：Multiple tokens named 「🛡️」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 85.10 / 确认 4.32 / 脆弱性 24.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- Post Quantum Changpeng Zhao | BSC | 降温中 | 强度 74.91 | 质量 65.42
+  - 主题摘要：CZ announced that BNB Chain is progressing toward post-quantum technology, sharing that a demo of an open-source post-quantum wallet is ready and a testnet is expected soon. The d…
+  - 资金 100.00 / 广度 85.49 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
 
 ## 轮动地图
 
-- BSC 正在承接最密集的叙事集合: 当前平均叙事强度为 77.03，其中已确认叙事 0 个。
-- Catility 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
-- Christmas One Week Away 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
+- BSC 正在承接最密集的叙事集合: 当前平均叙事强度为 79.05，其中已确认叙事 0 个。
+- Instar 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
+- MGGA Linked to Pop Mart Concept 需要防止叙事惯性误判: BSC 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
-- SixM GTA 6 RP Server Promotion | 质量 78.54 | 可交易性 94.68 | 风险 低
-- 美绵绵祥绵绵善绵绵 | 质量 77.61 | 可交易性 100.00 | 风险 低
-- Yann LeCun RTs Banthropic Meme | 质量 77.61 | 可交易性 100.00 | 风险 低
-- MGGA Linked to Pop Mart Concept | 质量 76.84 | 可交易性 100.00 | 风险 低
-- Teneo Protocol | 质量 76.61 | 可交易性 100.00 | 风险 低
-- Christmas One Week Away | 质量 75.19 | 可交易性 99.32 | 风险 低
-- Catility | 质量 74.83 | 可交易性 100.00 | 风险 低
-- 🛡️ | 质量 72.07 | 可交易性 92.03 | 风险 低
-- GORF | 质量 71.11 | 可交易性 100.00 | 风险 低
-- SixM Token Linked to GTA Server | 质量 69.10 | 可交易性 74.80 | 风险 低
+- MGGA Linked to Pop Mart Concept | 质量 78.95 | 可交易性 100.00 | 风险 低
+- 美绵绵祥绵绵善绵绵 | 质量 78.95 | 可交易性 100.00 | 风险 低
+- SixM GTA 6 RP Server Promotion | 质量 78.23 | 可交易性 94.17 | 风险 低
+- Instar | 质量 78.07 | 可交易性 100.00 | 风险 低
+- Teneo Protocol | 质量 76.50 | 可交易性 100.00 | 风险 低
+- Christmas One Week Away | 质量 76.41 | 可交易性 99.32 | 风险 低
+- EUV LITHOGRAPHY | 质量 75.89 | 可交易性 100.00 | 风险 低
+- Santana | 质量 75.74 | 可交易性 100.00 | 风险 低
+- Yann LeCun Endorses 'Declaude' Movement | 质量 74.05 | 可交易性 89.48 | 风险 低
+- 🛡️ | 质量 72.01 | 可交易性 91.77 | 风险 低
 
 ## 伪叙事风险
 
-- Catility | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- 🛡️ | 风险 51.82 | 原因：流动性偏薄
-- Yann LeCun RTs Banthropic Meme | 风险 46.06 | 原因：流动性偏薄
-- MGGA Linked to Pop Mart Concept | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- 美绵绵祥绵绵善绵绵 | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- Post Quantum Changpeng Zhao | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- 🛡️ | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- Santana | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- Promotion of ZGOAT Token on BSC | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
 
 ## 信号台
 
@@ -138,8 +135,8 @@
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：Teneo Protocol（Solana，分数 86.38）
-2. 共振最强代币：NIO（Solana，共振 100.0）
-3. 记忆层变化：Christmas One Week Away 当前为“新出现”
+1. 当前最强叙事：MGGA Linked to Pop Mart Concept（BSC，分数 86.01）
+2. 共振最强代币：JOB（Solana，共振 100.0）
+3. 记忆层变化：EUV LITHOGRAPHY 当前为“新出现”
 4. 最新官方催化：Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)
 #Binance #NarrativeOS #OpenClaw
