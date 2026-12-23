@@ -1,105 +1,102 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-12-23T01:17:28.189435+00:00
+- 生成时间：2026-12-23T07:24:13.244624+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
-- 高风险伪叙事：4
+- 高风险伪叙事：2
 
 ## 今日摘要
 
-- 当前最强叙事是 X Payments，所在链为 Solana，叙事强度 85.97。
-- 当前平均叙事强度为 80.59，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 SOLC，来自 Solana，共振分数 100.0。
-- 记忆层显示 Zolana classic 当前处于“新出现”状态。
-- 当前最需要防止误判的叙事是 Promotion of ZGOAT Token on BSC，伪叙事风险 57.02。
-- 最新官方催化来自 最新活动：Share Your Year in Review Story and Win From a 1,000 USDC Prize Pool!。
+- 当前最强叙事是 Folio Launches Animated UI Component Studio，所在链为 Solana，叙事强度 86.23。
+- 当前平均叙事强度为 81.59，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 ZEC，来自 Solana，共振分数 100.0。
+- 记忆层显示 Yi He Responds to Binance-OKX Controversy 当前处于“强化”状态。
+- 当前最需要防止误判的叙事是 Alleged Grey Wolf Token Promotion，伪叙事风险 57.02。
+- 最新官方催化来自 币安最新公告：Binance Earn Yield Arena: Share 349.8 Million MON With This Week’s New Limited-Time Offers! (2026-12-23)。
 
 ## 叙事雷达
 
-- X Payments | Solana | 降温中 | 强度 85.97 | 质量 77.12
-  - 主题摘要：Multiple tokens named 「XPAY」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 93.91 / 确认 4.32 / 脆弱性 14.00
+- Folio Launches Animated UI Component Studio | Solana | 降温中 | 强度 86.23 | 质量 77.20
+  - 主题摘要：According to Folio's post, Folio is a free studio offering 30 live, interactive animated UI components including buttons, toggles, tabs, forms, and toasts. Users can test each com…
+  - 资金 100.00 / 广度 91.52 / 确认 7.92 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Zolana classic | Solana | 加速中 | 强度 83.99 | 质量 75.95
-  - 主题摘要：Multiple tokens named 「ZOLC」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 79.44 / 确认 18.72 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Variational | Solana | 降温中 | 强度 83.51 | 质量 73.06
+- Variational | Solana | 降温中 | 强度 83.50 | 质量 73.05
   - 主题摘要：Multiple tokens named 「VAR」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 80.36 / 确认 4.32 / 脆弱性 14.00
+  - 资金 100.00 / 广度 80.33 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Robo Pad | Solana | 降温中 | 强度 81.60 | 质量 72.85
-  - 主题摘要：Multiple tokens named 「ROBO」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 79.67 / 确认 4.32 / 脆弱性 14.00
+- Doji Claims Early Entry on Santa Token | Solana | 降温中 | 强度 82.75 | 质量 72.75
+  - 主题摘要：According to Doji's post, the crypto developer and artist commented on a Financial Times report about stock market gains driven by traders' hopes for a 'Santa rally.' Doji stated…
+  - 资金 100.00 / 广度 88.33 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Bags Launches Boost Bot Upgrade | Solana | 降温中 | 强度 80.32 | 质量 73.05
-  - 主题摘要：According to Bags's post, the platform introduced the Bags Boost Bot, described as a new launch upgrade for every new Bags coin. The feature claims to inject liquidity into every…
-  - 资金 100.00 / 广度 79.94 / 确认 11.52 / 脆弱性 14.00
+- Bitcoin Classic Token Price and Logo | Solana | 降温中 | 强度 81.81 | 质量 71.34
+  - 主题摘要：According to Tianlong's post, Bitcoin Classic (BTCC) is trading at approximately $170K on the Etchy platform. Tianlong also highlighted the original Bitcoin logo from 2009, recrea…
+  - 资金 100.00 / 广度 95.60 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Trump's Party | Solana | 降温中 | 强度 77.38 | 质量 67.21
-  - 主题摘要：According to il Donaldo Trumpo's post, the parody account impersonating Donald Trump shared a festive message reading 'READY TO FIESTA!!!' accompanied by Christmas and party-theme…
-  - 资金 100.00 / 广度 86.69 / 确认 4.32 / 脆弱性 24.00
+- Bitcoin Classic Brand Revival | Solana | 降温中 | 强度 80.65 | 质量 69.39
+  - 主题摘要：According to Bitcoin Classic's post, the project announced the return of the original 2009 Bitcoin (BC) logo, drawing a parallel to Solana Classic. The project positions itself as…
+  - 资金 100.00 / 广度 95.05 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Film 'Between Breaths' Goes Viral | Solana | 点火期 | 强度 76.42 | 质量 73.22
-  - 主题摘要：According to reg's post, a limited-time film titled 'Between Breaths' by Disney, Netflix and BBC creator Florian tells the story of an orphaned polar bear named Grinch. The film i…
-  - 资金 95.45 / 广度 96.43 / 确认 7.92 / 脆弱性 14.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Alleged Syrup Staking Platform on Solana | Solana | 加速中 | 强度 75.56 | 质量 63.09
-  - 主题摘要：According to /B/ || Osmo's post, he announced plans to launch Syrup, a pump-swap-based single-sided staking and auto-compounding platform on Solana, drawing inspiration from Panca…
-  - 资金 100.00 / 广度 80.07 / 确认 18.72 / 脆弱性 14.00
+- Alleged Bitcoin Classic ($BTCC) Launch | Solana | 降温中 | 强度 80.16 | 质量 68.61
+  - 主题摘要：According to Savior's post, they allegedly launched Bitcoin Classic ($BTCC), an ecosystem combining live Bitcoin blockchain exploration, native Bitcoin wallet connectivity, and BT…
+  - 资金 100.00 / 广度 92.72 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Alleged Launch of Bitcoin Classic (BTCC) | Solana | 降温中 | 强度 80.11 | 质量 68.59
+  - 主题摘要：According to the post, an individual announced the launch of Bitcoin Classic (BTCC), describing it as a project built around Bitcoin's legacy. The claimed ecosystem includes live…
+  - 资金 100.00 / 广度 94.70 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Anonymous Santa Doge | Solana | 加速中 | 强度 77.54 | 质量 70.65
+  - 主题摘要：Multiple tokens named 「zSDOGE」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 86.80 / 确认 19.44 / 脆弱性 14.00
   - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Alleged Grey Wolf Token Promotion | BSC | 降温中 | 强度 74.43 | 质量 68.94
+- Yi He Responds to Binance-OKX Controversy | BSC | 降温中 | 强度 74.92 | 质量 63.20
+  - 主题摘要：Yi He, Co-Founder of Binance, replied to a user criticizing Binance by listing alleged issues on the OKX platform, including OKT, X Layer renaming, OKX Boost projects going to zer…
+  - 资金 100.00 / 广度 85.04 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Alleged Grey Wolf Token Promotion | BSC | 点火期 | 强度 72.38 | 质量 68.94
   - 主题摘要：According to Rutha Ileana's post, she promoted the launch of a 'Grey Wolf' (灰太狼) themed Meme coin, referencing the iconic Chinese animated character known for being 'indestructibl…
-  - 资金 100.00 / 广度 85.69 / 确认 4.32 / 脆弱性 14.00
+  - 资金 100.00 / 广度 84.34 / 确认 4.32 / 脆弱性 24.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- ⏹️ Emoji as Anti-AI Symbol | BSC | 降温中 | 强度 68.51 | 质量 57.09
+  - 主题摘要：According to KODAQ's post, the ⏹️ (stop sign) emoji has emerged as an anti-AI and pro-human symbol on X (formerly Twitter). A significant number of anti-AI-aligned profiles have a…
+  - 资金 96.67 / 广度 61.58 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Spring Festival Mascot 'Mei Mianmian' Revealed | BSC | 点火期 | 强度 69.58 | 质量 65.89
+- Alleged Spring Festival Mascot 'Mei Mianmian' Revealed | BSC | 点火期 | 强度 66.53 | 质量 65.08
   - 主题摘要：According to 宇神's post, the mascot for the Spring Festival Gala has been officially confirmed, named 「美绵绵·善绵绵·祥绵绵」. The post briefly announces this development without providing f…
-  - 资金 100.00 / 广度 82.53 / 确认 4.32 / 脆弱性 14.00
+  - 资金 94.71 / 广度 81.49 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- 滚雪球 | BSC | 点火期 | 强度 67.72 | 质量 59.59
-  - 主题摘要：According to 雪球's post, the XUEQIU token is scheduled to officially launch on the Flap mini-program at 12:06. The author's bio indicates the project is a BSC deflationary Meme tok…
-  - 资金 100.00 / 广度 77.40 / 确认 11.52 / 脆弱性 24.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Promotion of ZGOAT Token on BSC | BSC | 点火期 | 强度 67.66 | 质量 63.94
-  - 主题摘要：According to whats your card's post, the author shared a Solana contract address and noted that a project had reached nearly 200 million in market value on Solana, suggesting it w…
-  - 资金 100.00 / 广度 80.41 / 确认 4.32 / 脆弱性 24.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Alleged 'Niu Hui' Token Tied to Earthquake Cow Story | BSC | 降温中 | 强度 66.48 | 质量 52.60
-  - 主题摘要：According to 财神知我意🔶bnb's post, a pregnant cow survived 180 hours buried after an earthquake, and the crypto market also rebounded ('牛回'). Multiple tokens named '牛回' and '怀孕母牛被救' a…
-  - 资金 100.00 / 广度 69.85 / 确认 4.32 / 脆弱性 14.00
+- 我们都是小雪人 | BSC | 降温中 | 强度 65.62 | 质量 51.49
+  - 主题摘要：Multiple tokens named 「雪人」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 70.77 / 确认 0.00 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Yi He Responds to Binance-OKX Controversy | BSC | 点火期 | 强度 66.40 | 质量 61.18
-  - 主题摘要：Yi He, Co-Founder of Binance, replied with a laughing emoji to a post criticizing Binance. The referenced post accused Binance of unfairly targeting OKX and listed complaints abou…
-  - 资金 100.00 / 广度 84.91 / 确认 4.32 / 脆弱性 24.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- 首创加速理财出局模式 | BSC | 降温中 | 强度 65.36 | 质量 52.26
+  - 主题摘要：Multiple tokens named 「滚雪羊」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 67.97 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
 
 ## 轮动地图
 
-- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 80.59，其中已确认叙事 0 个。
-- Zolana classic 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
-- X Payments 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
+- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 81.59，其中已确认叙事 0 个。
+- Anonymous Santa Doge 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
+- Folio Launches Animated UI Component Studio 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
-- X Payments | 质量 77.12 | 可交易性 100.00 | 风险 低
-- Zolana classic | 质量 75.95 | 可交易性 100.00 | 风险 低
-- Film 'Between Breaths' Goes Viral | 质量 73.22 | 可交易性 81.84 | 风险 低
-- Variational | 质量 73.06 | 可交易性 100.00 | 风险 低
-- Bags Launches Boost Bot Upgrade | 质量 73.05 | 可交易性 95.10 | 风险 低
-- Robo Pad | 质量 72.85 | 可交易性 100.00 | 风险 低
+- Folio Launches Animated UI Component Studio | 质量 77.20 | 可交易性 100.00 | 风险 低
+- Variational | 质量 73.05 | 可交易性 100.00 | 风险 低
+- Doji Claims Early Entry on Santa Token | 质量 72.75 | 可交易性 90.99 | 风险 低
+- Bitcoin Classic Token Price and Logo | 质量 71.34 | 可交易性 99.13 | 风险 低
+- Anonymous Santa Doge | 质量 70.65 | 可交易性 74.43 | 风险 低
+- Bitcoin Classic Brand Revival | 质量 69.39 | 可交易性 93.80 | 风险 低
 - Alleged Grey Wolf Token Promotion | 质量 68.94 | 可交易性 100.00 | 风险 低
-- Trump's Party | 质量 67.21 | 可交易性 95.40 | 风险 低
-- Alleged Spring Festival Mascot 'Mei Mianmian' Revealed | 质量 65.89 | 可交易性 100.00 | 风险 低
-- Promotion of ZGOAT Token on BSC | 质量 63.94 | 可交易性 93.68 | 风险 低
+- Alleged Bitcoin Classic ($BTCC) Launch | 质量 68.61 | 可交易性 93.68 | 风险 低
+- Alleged Launch of Bitcoin Classic (BTCC) | 质量 68.59 | 可交易性 93.73 | 风险 低
+- Alleged Spring Festival Mascot 'Mei Mianmian' Revealed | 质量 65.08 | 可交易性 100.00 | 风险 低
 
 ## 伪叙事风险
 
-- Promotion of ZGOAT Token on BSC | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- Yi He Responds to Binance-OKX Controversy | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- Alleged Spring Festival Mascot 'Mei Mianmian' Revealed | 风险 51.82 | 原因：流动性偏薄
-- 滚雪球 | 风险 51.26 | 原因：流动性偏薄、近 1 小时净流入转负
-- Film 'Between Breaths' Goes Viral | 风险 48.94 | 原因：流动性偏薄
-- Trump's Party | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- Alleged Grey Wolf Token Promotion | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- Alleged Spring Festival Mascot 'Mei Mianmian' Revealed | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- 我们都是小雪人 | 风险 43.28 | 原因：流动性偏薄
 
 ## 信号台
 
@@ -114,6 +111,10 @@
 
 ## 官方催化
 
+- [Binance Earn Yield Arena: Share 349.8 Million MON With This Week’s New Limited-Time Offers! (2026-12-23)](https://www.binance.com/zh-CN/support/announcement/detail/03a3b32c92b34f0f9b83c8ae9b3acc80)
+  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region.&nbsp; Fellow Binancians,&nbsp; Binance Earn presents to you new offers that are new…
+- [Binance Lite Loan Christmas Special: Borrow Simply and Pay 50% Less in Fees (2026-12-23)](https://www.binance.com/zh-CN/support/announcement/detail/3f1999d750e342db9e2d6481a7fdceca)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancians, Binance is excited to extend the exclusive Lite Loan promotion f…
 - [Share Your Year in Review Story and Win From a 1,000 USDC Prize Pool!](https://www.binance.com/zh-CN/support/announcement/detail/d35396f2e2cf421fa2ed9df443c695c3)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, What a year it's been! Binance's 2026 Year in Review is he…
 - [Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23](https://www.binance.com/zh-CN/support/announcement/detail/6ab64c7ee5a64b669ace680e9ec652ce)
@@ -126,18 +127,14 @@
   - This is a general Binance Exchange Notice. Products and services referred to here may not be available in your region Fellow Binancians, Binance Futures will apply Last Price Protected (“LPP”) Mechanism on USDⓈ-Margined…
 - [Update on the Margin Tiers of USDⓈ-M Perpetual Contracts (2026-12-26)](https://www.binance.com/zh-CN/support/announcement/detail/a51df68922034bd39a4dc1fe1bfca4f2)
   - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Binance Futures will update the leverage and margin tiers of the following USDⓈ-M Perpetual…
-- [Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-23)](https://www.binance.com/zh-CN/support/announcement/detail/764620b5ce504ed8af5bee496cc12ff0)
-  - This is a general Binance Exchange Notice. Products and services referred to here may not be available in your region. Fellow Binancians, In order to increase market liquidity and improve users’ trading experience, Bina…
-- [Binance Lifestyle Christmas & New Year Campaign: Collect Gift Boxes and Share 20,000 USDT Worth of Rewards!](https://www.binance.com/zh-CN/support/announcement/detail/0592fa193d8741afba2c38d85c754955)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, This holiday season, we invite you to celebrate the Season…
 - [Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)](https://www.binance.com/zh-CN/support/announcement/detail/0e19c1abd2b744f08b6be784a6484dc8)
   - This is a general Binance Exchange Notice and a Notice for the purposes of the Clearing Rules . Products and services referred to here may not be available in your region. Fellow Binancians, To expand the list of tradin…
 
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：X Payments（Solana，分数 85.97）
-2. 共振最强代币：SOLC（Solana，共振 100.0）
-3. 记忆层变化：Zolana classic 当前为“新出现”
-4. 最新官方催化：Share Your Year in Review Story and Win From a 1,000 USDC Prize Pool!
+1. 当前最强叙事：Folio Launches Animated UI Component Studio（Solana，分数 86.23）
+2. 共振最强代币：ZEC（Solana，共振 100.0）
+3. 记忆层变化：Yi He Responds to Binance-OKX Controversy 当前为“强化”
+4. 最新官方催化：Binance Earn Yield Arena: Share 349.8 Million MON With This Week’s New Limited-Time Offers! (2026-12-23)
 #Binance #NarrativeOS #OpenClaw
