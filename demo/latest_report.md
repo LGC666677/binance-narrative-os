@@ -1,102 +1,103 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-12-26T19:47:46.261707+00:00
+- 生成时间：2026-12-26T23:08:53.776454+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
 - 高风险伪叙事：0
 
 ## 今日摘要
 
-- 当前最强叙事是 xpayllc，所在链为 Solana，叙事强度 88.79。
-- 当前平均叙事强度为 81.44，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 ZEC，来自 Solana，共振分数 100.0。
-- 记忆层显示 Deep Fried Meme Meta Trend on X 当前处于“新出现”状态。
+- 当前最强叙事是 xpayllc，所在链为 Solana，叙事强度 87.5。
+- 当前平均叙事强度为 82.25，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 TAPP，来自 Solana，共振分数 100.0。
+- 记忆层显示 Promotion of $1SOL Meme Coin Narrative 当前处于“新出现”状态。
 - 当前最需要防止误判的叙事是 Yi He on Industry Leader Effect，伪叙事风险 48.94。
 - 最新官方催化来自 币安最新公告：Notice of Updates on the Dividend Adjustment Process of Multiple TradFi Perpetual Contracts。
 
 ## 叙事雷达
 
-- xpayllc | Solana | 加速中 | 强度 88.79 | 质量 80.86
+- xpayllc | Solana | 降温中 | 强度 87.50 | 质量 79.01
   - 主题摘要：XPAY powers a payment layer for AI agents and APIs, enabling pay-per-request transactions in USDC without accounts or API keys. The logo features a stylized 'X' design, reflecting…
-  - 资金 100.00 / 广度 95.79 / 确认 18.72 / 脆弱性 14.00
+  - 资金 100.00 / 广度 97.57 / 确认 7.92 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Promotion of $1SOL Meme Coin Narrative | Solana | 加速中 | 强度 86.90 | 质量 80.45
+  - 主题摘要：According to riskbets's post, they are promoting a meme coin called $1SOL on Solana, encouraging traders to buy 1 SOL worth of the coin. riskbets claims the coin is currently at a…
+  - 资金 100.00 / 广度 93.90 / 确认 19.44 / 脆弱性 14.00
   - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Variational | Solana | 降温中 | 强度 85.72 | 质量 76.06
-  - 主题摘要：VAR token represents Variational, a platform offering on-chain trading across multiple asset classes including cryptocurrencies, stocks, commodities, and indices. The logo feature…
-  - 资金 100.00 / 广度 87.74 / 确认 7.92 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- 格莱普正念之城 | BSC | 降温中 | 强度 83.95 | 质量 76.85
-  - 主题摘要：Binance announced a partnership with Gelephu Mindfulness City (GMC) in Bhutan, having secured in-principle approval to establish regulated digital asset operations within GMC, wit…
-  - 资金 100.00 / 广度 93.00 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Uncertain:Discussion on Binance Entering Bhutan | BSC | 降温中 | 强度 83.90 | 质量 76.76
-  - 主题摘要：According to Dirssss's post, Binance has entered Bhutan. The post humorously notes that following tradition, a Bhutanese-language greeting image should be sent. The associated tok…
-  - 资金 100.00 / 广度 92.71 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Folio | Solana | 降温中 | 强度 83.09 | 质量 72.42
+- Teneo Protocol | Solana | 加速中 | 强度 86.46 | 质量 77.69
+  - 主题摘要：Multiple tokens named 「TENEO」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 85.24 / 确认 18.72 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Folio | Solana | 降温中 | 强度 83.70 | 质量 73.37
   - 主题摘要：FOLIO is a brokerage app designed to simplify financial transactions through blockchain technology. The project offers a private beta opportunity, inviting users to join the waitl…
-  - 资金 100.00 / 广度 79.51 / 确认 7.92 / 脆弱性 14.00
+  - 资金 100.00 / 广度 79.37 / 确认 7.92 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Deep Fried Meme Meta Trend on X | Solana | 降温中 | 强度 80.44 | 质量 74.62
-  - 主题摘要：According to jam's post, the 'Deep Fried' meme style is emerging as a dominant trend on X, reportedly garnering 1.4 million views within a day. jam highlighted the viral spread of…
-  - 资金 100.00 / 广度 90.38 / 确认 4.32 / 脆弱性 14.00
+- 格莱普正念之城 | BSC | 降温中 | 强度 82.38 | 质量 77.09
+  - 主题摘要：Binance announced a partnership with Gelephu Mindfulness City (GMC) in Bhutan, having secured in-principle approval to establish regulated digital asset operations within GMC, wit…
+  - 资金 100.00 / 广度 93.79 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Cyber Agent Cash | Solana | 降温中 | 强度 80.30 | 质量 71.80
-  - 主题摘要：CAC (Cyber Agent Cash) draws inspiration from cyber security themes, as reflected in its logo featuring a shield emblem. The token aims to empower users through decentralized fina…
-  - 资金 100.00 / 广度 76.18 / 确认 4.32 / 脆弱性 24.00
+- Uncertain:Discussion on Binance Entering Bhutan | BSC | 降温中 | 强度 82.33 | 质量 77.00
+  - 主题摘要：According to Dirssss's post, Binance has entered Bhutan. The post humorously notes that following tradition, a Bhutanese-language greeting image should be sent. The associated tok…
+  - 资金 100.00 / 广度 93.50 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Yi He on Industry Leader Effect | BSC | 点火期 | 强度 78.89 | 质量 76.51
+- 1SOL Community Promotes Holder Rewards | Solana | 加速中 | 强度 80.48 | 质量 69.76
+  - 主题摘要：According to Nosebleed's post, the main narrative surrounding the 1SOL token is to buy and hold it. Nosebleed stated that there are currently no holder rewards and suggested that…
+  - 资金 100.00 / 广度 79.37 / 确认 19.44 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Alleged Happyfeet Meme Token Launch | Solana | 点火期 | 强度 80.19 | 质量 78.65
+  - 主题摘要：According to petal's post, a rare Arctic seabird named Happyfeet was rescued in Brooklyn on Christmas Eve after being blown off course from the Arctic, going viral as a 'Christmas…
+  - 资金 100.00 / 广度 91.09 / 确认 15.12 / 脆弱性 14.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- Yi He on Industry Leader Effect | BSC | 点火期 | 强度 79.76 | 质量 77.51
   - 主题摘要：Yi He, Co-Founder of Binance, commented on the 'head effect' in any industry, referencing the 3Q War in Chinese internet history. She noted that some industry players who cannot c…
   - 资金 100.00 / 广度 100.00 / 确认 7.92 / 脆弱性 14.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Freenet 1.0 and Crypto Donation | Solana | 加速中 | 强度 78.50 | 质量 75.76
-  - 主题摘要：According to Fox's post, Freenet, a decentralized technology project created by Ian Clarke in 1999, officially released version 1.0, enabling users to build websites, social media…
-  - 资金 100.00 / 广度 90.08 / 确认 18.72 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- didi Camel Trending on X | Solana | 降温中 | 强度 78.08 | 质量 71.37
-  - 主题摘要：According to Capri's post, the 'didi camel' meme character and its animal variants featuring the skull emoji are reportedly taking over the X platform. Capri suggested these could…
-  - 资金 100.00 / 广度 82.53 / 确认 11.52 / 脆弱性 24.00
+- NBC | Solana | 降温中 | 强度 76.44 | 质量 66.10
+  - 主题摘要：NBC token draws inspiration from NBCUniversal, a major media conglomerate. The logo features a classical building design, reflecting the company's cultural influence. NBC aims to…
+  - 资金 100.00 / 广度 57.16 / 确认 4.32 / 脆弱性 0.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Telepad Launches Telegram Coin Tool | Solana | 加速中 | 强度 76.57 | 质量 64.83
-  - 主题摘要：According to Telepad's post, the platform promotes a tool for launching coins directly on pump.fun from Telegram, featuring image and banner upload, Holder Rewards, Mayhem Mode, V…
-  - 资金 100.00 / 广度 81.10 / 确认 19.44 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Alleged Sapporo Blizzard Uber Eats Rider Token | BSC | 降温中 | 强度 75.38 | 质量 66.19
-  - 主题摘要：According to Seventeen's post, a once-in-a-decade blizzard shut down Sapporo, canceling 550 trains and halting streetcars. An Uber Eats rider who cycled through the whiteout went…
-  - 资金 100.00 / 广度 72.53 / 确认 4.32 / 脆弱性 14.00
+- QuantumPad | Solana | 降温中 | 强度 76.31 | 质量 66.23
+  - 主题摘要：QuantumPad (QPAD) is a token inspired by quantum computing technology, aiming to revolutionize decentralized finance through advanced AI-driven solutions. The logo features a styl…
+  - 资金 100.00 / 广度 57.59 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- 头顶一块布 | BSC | 降温中 | 强度 72.41 | 质量 58.55
+- 头顶一块布 | BSC | 降温中 | 强度 71.63 | 质量 58.39
   - 主题摘要：Multiple tokens named 「全球我最富」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 76.18 / 确认 4.32 / 脆弱性 14.00
+  - 资金 100.00 / 广度 76.28 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Xi'an 'Leading Sheep' Meme Coin Narrative | BSC | 点火期 | 强度 68.70 | 质量 59.41
+- Feihua Arena | BSC | 降温中 | 强度 71.47 | 质量 61.28
+  - 主题摘要：Multiple tokens named 「飞花令」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 73.68 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Alleged Xi'an 'Leading Sheep' Meme Coin Narrative | BSC | 点火期 | 强度 69.57 | 质量 60.40
   - 主题摘要：According to 顶尖🔶BNB's post, a token named '领头羊' (Leading Sheep) has emerged in connection with Xi'an, framed around a sheep-year narrative ahead of 2027. The author claims the tok…
-  - 资金 100.00 / 广度 85.63 / 确认 7.92 / 脆弱性 14.00
+  - 资金 100.00 / 广度 85.40 / 确认 7.92 / 脆弱性 14.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
 
 ## 轮动地图
 
-- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 81.44，其中已确认叙事 0 个。
-- Freenet 1.0 and Crypto Donation 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
-- Variational 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
+- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 82.25，其中已确认叙事 0 个。
+- Promotion of $1SOL Meme Coin Narrative 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
+- xpayllc 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
-- xpayllc | 质量 80.86 | 可交易性 100.00 | 风险 低
-- 格莱普正念之城 | 质量 76.85 | 可交易性 100.00 | 风险 低
-- Uncertain:Discussion on Binance Entering Bhutan | 质量 76.76 | 可交易性 100.00 | 风险 低
-- Yi He on Industry Leader Effect | 质量 76.51 | 可交易性 100.00 | 风险 低
-- Variational | 质量 76.06 | 可交易性 100.00 | 风险 低
-- Freenet 1.0 and Crypto Donation | 质量 75.76 | 可交易性 88.73 | 风险 低
-- Deep Fried Meme Meta Trend on X | 质量 74.62 | 可交易性 95.17 | 风险 低
-- Folio | 质量 72.42 | 可交易性 99.38 | 风险 低
-- Cyber Agent Cash | 质量 71.80 | 可交易性 100.00 | 风险 低
-- didi Camel Trending on X | 质量 71.37 | 可交易性 86.93 | 风险 低
+- Promotion of $1SOL Meme Coin Narrative | 质量 80.45 | 可交易性 100.00 | 风险 低
+- xpayllc | 质量 79.01 | 可交易性 100.00 | 风险 低
+- Alleged Happyfeet Meme Token Launch | 质量 78.65 | 可交易性 100.00 | 风险 低
+- Teneo Protocol | 质量 77.69 | 可交易性 100.00 | 风险 低
+- Yi He on Industry Leader Effect | 质量 77.51 | 可交易性 100.00 | 风险 低
+- 格莱普正念之城 | 质量 77.09 | 可交易性 100.00 | 风险 低
+- Uncertain:Discussion on Binance Entering Bhutan | 质量 77.00 | 可交易性 100.00 | 风险 低
+- Folio | 质量 73.37 | 可交易性 99.38 | 风险 低
+- 1SOL Community Promotes Holder Rewards | 质量 69.76 | 可交易性 78.91 | 风险 低
+- QuantumPad | 质量 66.23 | 可交易性 100.00 | 风险 低
 
 ## 伪叙事风险
 
 - Yi He on Industry Leader Effect | 风险 48.94 | 原因：流动性偏薄
 - Alleged Xi'an 'Leading Sheep' Meme Coin Narrative | 风险 48.94 | 原因：流动性偏薄
-- Cyber Agent Cash | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- 头顶一块布 | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- Alleged Happyfeet Meme Token Launch | 风险 43.18 | 原因：流动性偏薄
 
 ## 信号台
 
@@ -131,8 +132,8 @@
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：xpayllc（Solana，分数 88.79）
-2. 共振最强代币：ZEC（Solana，共振 100.0）
-3. 记忆层变化：Deep Fried Meme Meta Trend on X 当前为“新出现”
+1. 当前最强叙事：xpayllc（Solana，分数 87.5）
+2. 共振最强代币：TAPP（Solana，共振 100.0）
+3. 记忆层变化：Promotion of $1SOL Meme Coin Narrative 当前为“新出现”
 4. 最新官方催化：Notice of Updates on the Dividend Adjustment Process of Multiple TradFi Perpetual Contracts
 #Binance #NarrativeOS #OpenClaw
