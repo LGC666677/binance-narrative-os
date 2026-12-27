@@ -1,109 +1,112 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-12-27T16:04:19.916477+00:00
+- 生成时间：2026-12-27T20:36:21.202583+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
-- 高风险伪叙事：1
+- 高风险伪叙事：3
 
 ## 今日摘要
 
-- 当前最强叙事是 Teneo Protocol，所在链为 Solana，叙事强度 86.78。
-- 当前平均叙事强度为 81.48，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 PILLY，来自 Solana，共振分数 91.71。
-- 记忆层显示 Alleged Sheep Mascot Linked to 'YangYang De Yi' 当前处于“新出现”状态。
-- 当前最需要防止误判的叙事是 CZ says Bhutan is beautiful，伪叙事风险 57.02。
+- 当前最强叙事是 X Payments，所在链为 Solana，叙事强度 88.34。
+- 当前平均叙事强度为 83.21，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 ZEC，来自 Solana，共振分数 100.0。
+- 记忆层显示 X Payments 当前处于“新出现”状态。
+- 当前最需要防止误判的叙事是 BTCdayu Adopts Pleasant Goat Avatar，伪叙事风险 51.82。
 - 最新官方催化来自 币安最新公告：Notice of Updates on the Dividend Adjustment Process of Multiple TradFi Perpetual Contracts。
 
 ## 叙事雷达
 
-- Teneo Protocol | Solana | 降温中 | 强度 86.78 | 质量 77.78
-  - 主题摘要：Multiple tokens named 「TENEO」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 93.47 / 确认 7.92 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Sheep Mascot Linked to 'YangYang De Yi' | BSC | 降温中 | 强度 85.76 | 质量 78.25
-  - 主题摘要：According to Dirssss's post, they shared content referencing a 'CCTV-certified Cash Sheep' (现金羊), along with a link to an external article, suggesting a positive symbolic meaning.…
-  - 资金 100.00 / 广度 97.67 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Variational | Solana | 降温中 | 强度 85.61 | 质量 75.90
+- X Payments | Solana | 加速中 | 强度 88.34 | 质量 80.40
+  - 主题摘要：Multiple tokens named 「XPAY」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 94.27 / 确认 18.72 / 脆弱性 14.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Variational | Solana | 加速中 | 强度 86.22 | 质量 78.53
   - 主题摘要：Multiple tokens named 「VAR」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 88.11 / 确认 7.92 / 脆弱性 14.00
+  - 资金 100.00 / 广度 88.03 / 确认 18.72 / 脆弱性 24.00
+  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
+- Teneo Protocol | Solana | 降温中 | 强度 85.85 | 质量 76.50
+  - 主题摘要：Multiple tokens named 「TENEO」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 93.47 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Folio | Solana | 降温中 | 强度 84.42 | 质量 74.05
+- Folio | Solana | 降温中 | 强度 85.73 | 质量 76.09
   - 主题摘要：Multiple tokens named 「FOLIO」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 81.04 / 确认 7.92 / 脆弱性 14.00
+  - 资金 100.00 / 广度 87.81 / 确认 7.92 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged 'Bao Fu Xiao Yang' Meme Coin Promotion | BSC | 降温中 | 强度 84.22 | 质量 77.07
-  - 主题摘要：According to 堂妹's post, a token named「豹富小羊」(Bao Fu Xiao Yang) is being promoted with claims that it is the 'official Year of the Sheep mascot' from the Bing Dwen Dwen brand, featu…
-  - 资金 100.00 / 广度 93.72 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- clark | Solana | 降温中 | 强度 81.56 | 质量 71.95
+- clark | Solana | 降温中 | 强度 83.55 | 质量 77.86
   - 主题摘要：Multiple tokens named 「CLARK」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 86.22 / 确认 4.32 / 脆弱性 14.00
+  - 资金 100.00 / 广度 93.73 / 确认 7.92 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Uncertain:Discussion on Binance Entering Bhutan | BSC | 降温中 | 强度 81.04 | 质量 78.07
-  - 主题摘要：According to Dirssss's post, Binance has entered Bhutan. The post humorously notes that following tradition, a Dzongkha-language greeting image should be sent. The associated toke…
-  - 资金 100.00 / 广度 97.08 / 确认 4.32 / 脆弱性 24.00
+- Toly Jokes About NUKE Meme Coin | Solana | 降温中 | 强度 83.31 | 质量 76.19
+  - 主题摘要：Anatoly Yakovenko, co-founder of Solana Labs, commented in a reply about the potential for meme coins to proliferate, jokingly suggesting a 'Wen Nuke Cuba From Orbit' coin. The re…
+  - 资金 100.00 / 广度 91.34 / 确认 3.60 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- 格莱普正念之城 | BSC | 降温中 | 强度 80.61 | 质量 77.57
+- Alleged Sheep Mascot Linked to 'YangYang De Yi' | BSC | 降温中 | 强度 82.31 | 质量 78.44
+  - 主题摘要：According to Dirssss's post, they shared a link from a social media platform referencing a concept called 「现金羊」(Cash Sheep), claiming it has been certified by CCTV (China Central…
+  - 资金 100.00 / 广度 98.31 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Alleged 'Bao Fu Xiao Yang' Meme Coin Promotion | BSC | 降温中 | 强度 80.87 | 质量 77.32
+  - 主题摘要：According to 堂妹's post, a character named「豹富-小羊」was allegedly announced as an official Year of the Sheep mascot, described as featuring a gold pendant symbolizing wealth and good…
+  - 资金 100.00 / 广度 94.57 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Uncertain:Discussion on Binance Entering Bhutan | BSC | 降温中 | 强度 79.52 | 质量 74.44
+  - 主题摘要：According to Dirssss's post, Binance has entered Bhutan. The post humorously notes that following tradition, a Bhutanese-language greeting image should be sent. The associated tok…
+  - 资金 100.00 / 广度 96.80 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- 格莱普正念之城 | BSC | 降温中 | 强度 79.04 | 质量 73.89
   - 主题摘要：Binance announced a partnership with Gelephu Mindfulness City (GMC) in Bhutan, having secured in-principle approval to establish regulated digital asset operations within GMC, wit…
-  - 资金 100.00 / 广度 95.41 / 确认 4.32 / 脆弱性 24.00
+  - 资金 100.00 / 广度 95.04 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Baby Hedwig Owl Goes Viral | Solana | 降温中 | 强度 79.86 | 质量 70.71
-  - 主题摘要：According to zump's post, the Harry Potter Shop's Baby Hedwig plush has gone viral on social media, with widespread enthusiasm and purchases. The viral trend has also inspired rel…
-  - 资金 100.00 / 广度 90.33 / 确认 15.12 / 脆弱性 24.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- clark | BSC | 降温中 | 强度 79.43 | 质量 71.42
-  - 主题摘要：Multiple tokens named 「clark」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 81.08 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Royal Mint Harry Potter Coins | Solana | 降温中 | 强度 78.26 | 质量 69.81
-  - 主题摘要：According to 0xAmeri's post, the Royal Mint is producing official Harry Potter-themed coins as part of a campaign to promote the upcoming Harry Potter television series. 0xAmeri e…
-  - 资金 100.00 / 广度 69.54 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- United Gold Reserve | Solana | 降温中 | 强度 77.88 | 质量 67.62
-  - 主题摘要：Multiple tokens named 「UGR」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 62.23 / 确认 4.32 / 脆弱性 0.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- CZ says Bhutan is beautiful | BSC | 点火期 | 强度 77.59 | 质量 76.37
-  - 主题摘要：CZ (Changpeng Zhao), co-founder of Binance, posted 'Bhutan is beautiful!' in reply to a user sharing their experience of visiting Bhutan with CZ. The tweet highlights a casual tra…
-  - 资金 100.00 / 广度 91.39 / 确认 4.32 / 脆弱性 24.00
+- BTCdayu Adopts Pleasant Goat Avatar | BSC | 点火期 | 强度 78.69 | 质量 76.00
+  - 主题摘要：According to 大宇's post, the crypto investor adopted a new profile picture featuring the animated character Pleasant Goat (喜羊羊), explaining that the avatar symbolizes himself as a…
+  - 资金 100.00 / 广度 97.75 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Ellie | Solana | 降温中 | 强度 77.47 | 质量 68.79
+- CZ says Bhutan is beautiful | BSC | 点火期 | 强度 78.03 | 质量 76.40
+  - 主题摘要：CZ (Changpeng Zhao), co-founder of Binance, posted 'Bhutan is beautiful!' in reply to a user sharing their experience of visiting Bhutan with CZ. The tweet highlights a casual tra…
+  - 资金 100.00 / 广度 91.49 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- Ellie | Solana | 降温中 | 强度 76.49 | 质量 69.02
   - 主题摘要：According to DailyCat's post, a creative concept combining a Golden Retriever with the Elephantidae (ゾウ科) family was shared, depicting a humorous hybrid creature. The post origina…
-  - 资金 100.00 / 广度 78.19 / 确认 11.52 / 脆弱性 14.00
+  - 资金 100.00 / 广度 78.28 / 确认 11.52 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- IF Token Bullish Sentiment | Solana | 点火期 | 强度 76.16 | 质量 75.38
+  - 主题摘要：According to pvy's post, a token address was shared claiming that JK Rowling owns a charity and that trading fees would be directed to her charity. The post quoted another user as…
+  - 资金 100.00 / 广度 90.67 / 确认 11.52 / 脆弱性 24.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
 
 ## 轮动地图
 
-- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 81.48，其中已确认叙事 0 个。
+- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 83.21，其中已确认叙事 0 个。
+- X Payments 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
 - Teneo Protocol 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
-- Alleged Sheep Mascot Linked to 'YangYang De Yi' | 质量 78.25 | 可交易性 100.00 | 风险 低
-- Uncertain:Discussion on Binance Entering Bhutan | 质量 78.07 | 可交易性 100.00 | 风险 低
-- Teneo Protocol | 质量 77.78 | 可交易性 100.00 | 风险 低
-- 格莱普正念之城 | 质量 77.57 | 可交易性 100.00 | 风险 低
-- Alleged 'Bao Fu Xiao Yang' Meme Coin Promotion | 质量 77.07 | 可交易性 100.00 | 风险 低
-- CZ says Bhutan is beautiful | 质量 76.37 | 可交易性 100.00 | 风险 低
-- Variational | 质量 75.90 | 可交易性 99.38 | 风险 低
-- Folio | 质量 74.05 | 可交易性 100.00 | 风险 低
-- clark | 质量 71.95 | 可交易性 90.43 | 风险 低
-- clark | 质量 71.42 | 可交易性 93.83 | 风险 低
+- X Payments | 质量 80.40 | 可交易性 100.00 | 风险 低
+- Variational | 质量 78.53 | 可交易性 100.00 | 风险 低
+- Alleged Sheep Mascot Linked to 'YangYang De Yi' | 质量 78.44 | 可交易性 100.00 | 风险 低
+- clark | 质量 77.86 | 可交易性 100.00 | 风险 低
+- Alleged 'Bao Fu Xiao Yang' Meme Coin Promotion | 质量 77.32 | 可交易性 100.00 | 风险 低
+- Teneo Protocol | 质量 76.50 | 可交易性 100.00 | 风险 低
+- CZ says Bhutan is beautiful | 质量 76.40 | 可交易性 100.00 | 风险 低
+- Toly Jokes About NUKE Meme Coin | 质量 76.19 | 可交易性 100.00 | 风险 低
+- Folio | 质量 76.09 | 可交易性 100.00 | 风险 低
+- BTCdayu Adopts Pleasant Goat Avatar | 质量 76.00 | 可交易性 92.41 | 风险 低
 
 ## 伪叙事风险
 
-- CZ says Bhutan is beautiful | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- Uncertain:Discussion on Binance Entering Bhutan | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- 格莱普正念之城 | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- BTCdayu Adopts Pleasant Goat Avatar | 风险 51.82 | 原因：流动性偏薄
+- CZ says Bhutan is beautiful | 风险 51.82 | 原因：流动性偏薄
+- IF Token Bullish Sentiment | 风险 51.26 | 原因：流动性偏薄、近 1 小时净流入转负
+- clark | 风险 42.14 | 原因：流动性偏薄、近 1 小时净流入转负
+- Toly Jokes About NUKE Meme Coin | 风险 40.40 | 原因：流动性偏薄
 
 ## 信号台
 
 - DONOR | BSC | 看多 | 新鲜度 78.14 | 暂无直接叙事映射
 - MEMOZ | BSC | 看多 | 新鲜度 75.29 | 暂无直接叙事映射
-- TORTOISE | Base | 看多 | 新鲜度 47.69 | 暂无直接叙事映射
 - TRUE | Base | 看多 | 新鲜度 42.94 | 暂无直接叙事映射
 - ANTS | Base | 看多 | 新鲜度 38.41 | 暂无直接叙事映射
+- QUADRA | Base | 看多 | 新鲜度 38.24 | 暂无直接叙事映射
 
 ## 官方催化
 
@@ -129,8 +132,8 @@
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：Teneo Protocol（Solana，分数 86.78）
-2. 共振最强代币：PILLY（Solana，共振 91.71）
-3. 记忆层变化：Alleged Sheep Mascot Linked to 'YangYang De Yi' 当前为“新出现”
+1. 当前最强叙事：X Payments（Solana，分数 88.34）
+2. 共振最强代币：ZEC（Solana，共振 100.0）
+3. 记忆层变化：X Payments 当前为“新出现”
 4. 最新官方催化：Notice of Updates on the Dividend Adjustment Process of Multiple TradFi Perpetual Contracts
 #Binance #NarrativeOS #OpenClaw
