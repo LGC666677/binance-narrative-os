@@ -1,114 +1,114 @@
 # 币安叙事中枢 2.0
 
-- 生成时间：2026-12-29T16:00:33.164034+00:00
+- 生成时间：2026-12-29T22:10:37.140995+00:00
 - 跟踪叙事：14
 - 已确认叙事：0
 - 高风险伪叙事：4
 
 ## 今日摘要
 
-- 当前最强叙事是 toly Comments on Spoderman Token，所在链为 Solana，叙事强度 82.42。
-- 当前平均叙事强度为 81.36，其中已确认叙事 0 个。
-- 注意力与资金共振最强的代币是 ZEC，来自 Solana，共振分数 100.0。
-- 记忆层显示 Alleged 2027 Token Linked to Kevin Xu 当前处于“新出现”状态。
-- 当前最需要防止误判的叙事是 Uncertain:Chinese MEME 'Zao Lang' Concept Promotion，伪叙事风险 57.02。
+- 当前最强叙事是 Folio，所在链为 Solana，叙事强度 85.19。
+- 当前平均叙事强度为 83.19，其中已确认叙事 0 个。
+- 注意力与资金共振最强的代币是 MAX，来自 Solana，共振分数 100.0。
+- 记忆层显示 Folio 当前处于“新出现”状态。
+- 当前最需要防止误判的叙事是 Auda City Moonbase Concept，伪叙事风险 57.02。
 - 最新官方催化来自 币安最新公告：Binance Will Support Potential Excise Distribution for EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SQQQ, TQQQ, UVXY, SPY via bStocks。
 
 ## 叙事雷达
 
-- toly Comments on Spoderman Token | Solana | 加速中 | 强度 82.42 | 质量 83.07
-  - 主题摘要：Anatoly Yakovenko, co-founder of Solana Labs, replied to a post by @OG_GENPE and @McFaul, asking about the contract address of a token named 'Nuke Cuba From Orbit' and suggesting…
-  - 资金 100.00 / 广度 100.00 / 确认 23.04 / 脆弱性 24.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Alleged 2027 Token Linked to Kevin Xu | Solana | 降温中 | 强度 82.14 | 质量 72.52
-  - 主题摘要：According to Esoteric's post, Kevin Xu is allegedly linked to a 2027 token on Solana, with claims that 100% of Pump creator fees and 10% of the token supply are redirected to his…
-  - 资金 100.00 / 广度 86.30 / 确认 4.32 / 脆弱性 14.00
+- Folio | Solana | 降温中 | 强度 85.19 | 质量 75.70
+  - 主题摘要：Multiple tokens named 「FOLIO」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 83.72 / 确认 17.16 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Ketnipz Post Gains 50K Likes | Solana | 降温中 | 强度 82.01 | 质量 72.68
+- Pope Leo XIV's Dog Named Max | Solana | 降温中 | 强度 84.44 | 质量 77.14
+  - 主题摘要：Multiple tokens named 「Max」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
+  - 资金 100.00 / 广度 88.68 / 确认 11.52 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- 2027 WILL BE GREAT⁠ | Solana | 降温中 | 强度 83.08 | 质量 77.66
   - 主题摘要：Multiple tokens named 「2027」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 82.97 / 确认 4.32 / 脆弱性 14.00
+  - 资金 100.00 / 广度 95.71 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- 2027 Leaks Meme Trending on TikTok | Solana | 降温中 | 强度 81.82 | 质量 72.24
+- 2027 Leaks Meme Trending on TikTok | Solana | 降温中 | 强度 82.79 | 质量 77.42
   - 主题摘要：Multiple tokens named 「2027」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 85.36 / 确认 4.32 / 脆弱性 14.00
+  - 资金 100.00 / 广度 94.89 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Anthropig Token Tied to Viral Claude Meme | Solana | 加速中 | 强度 81.34 | 质量 80.06
-  - 主题摘要：According to AJ's post, a viral video on X depicting a pig joining a Claude AI cult has gained over 300,000 views and 10,000 likes within hours. AJ proposed creating a Meme图 based…
-  - 资金 100.00 / 广度 90.51 / 确认 22.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察龙头币流动性和聪明钱参与度是否同步上升。
-- Sun Yuchen Calls for Big Results in 2027 | BSC | 降温中 | 强度 81.20 | 质量 75.05
+- Ketnipz Post Gains 50K Likes | Solana | 降温中 | 强度 82.55 | 质量 77.10
+  - 主题摘要：According to s's post, a post by the well-known crypto Twitter artist Ketnipz gained 50,000 likes within 12 hours on X. The quoted tweet by Ketnipz simply stated 「2027 will be dif…
+  - 资金 100.00 / 广度 93.83 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Alleged Launch of Mr 2027 Guy Token | Solana | 降温中 | 强度 82.49 | 质量 77.10
+  - 主题摘要：According to Buyer of Blood🩸's post, the account claims to have onboarded the artist behind the viral 'Mr 2027 Guy' meme, which garnered over 2 million views on Twitter and went v…
+  - 资金 100.00 / 广度 93.83 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Kevin Xu Bullish on NIVEK | Solana | 降温中 | 强度 82.49 | 质量 77.10
+  - 主题摘要：According to Kevin Xu's post, Kevin Xu expressed a bullish stance on the INVERSE KEVIN (NIVEK) token in a reply to a post discussing AI predictions for 2027. The brief comment ind…
+  - 资金 100.00 / 广度 93.83 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- alon Bullish Market Outlook for 2027 | Solana | 降温中 | 强度 82.49 | 质量 78.09
+  - 主题摘要：According to alon's post, alon, co-founder of pump.fun, expressed a strongly bullish outlook on the crypto market, suggesting that prices are heading 'infinitely higher' by 2027 a…
+  - 资金 100.00 / 广度 97.13 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Sun Yuchen Calls for Big Results in 2027 | BSC | 降温中 | 强度 80.80 | 质量 75.25
   - 主题摘要：According to 追风's post, Binance is evolving from a crypto exchange into a global financial super app under the vision of 'All Finance on Binance.' The post highlights key 2026 mil…
-  - 资金 100.00 / 广度 87.01 / 确认 4.32 / 脆弱性 24.00
+  - 资金 100.00 / 广度 87.68 / 确认 4.32 / 脆弱性 24.00
   - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Alleged Launch of Mr 2027 Guy Token | Solana | 降温中 | 强度 80.64 | 质量 70.52
-  - 主题摘要：According to Buyer of Blood🩸's post, they claimed to have onboarded the artist behind the viral 'Mr 2027 Guy' meme, which garnered over 2 million views on Twitter and went viral o…
-  - 资金 100.00 / 广度 81.08 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Kevin Xu Bullish on NIVEK | Solana | 降温中 | 强度 80.64 | 质量 70.52
-  - 主题摘要：Multiple tokens named 「2027」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 81.08 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- United States Federal Fund | Solana | 降温中 | 强度 79.91 | 质量 66.62
-  - 主题摘要：Multiple tokens named 「USFF」are being launched simultaneously with little to no verifiable information. Please exercise caution and perform due diligence.
-  - 资金 100.00 / 广度 58.91 / 确认 4.32 / 脆弱性 0.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- Uncertain:Chinese MEME 'Zao Lang' Concept Promotion | BSC | 点火期 | 强度 79.32 | 质量 76.46
-  - 主题摘要：According to orchid's post, a Binance Square article on the Binance 2026 annual review highlighted 「造浪」 as a key concept for the future of Chinese MEME tokens, identifying 林晚晚的猫 a…
-  - 资金 100.00 / 广度 91.71 / 确认 4.32 / 脆弱性 24.00
+- Uncertain:Chinese MEME 'Zao Lang' Concept Promotion | BSC | 点火期 | 强度 79.96 | 质量 76.55
+  - 主题摘要：According to orchid's post, a Binance Square article titled 'Binance 2026 Annual Review' highlighted the future of Chinese-language MEME tokens with the keyword '造浪' (Make Waves).…
+  - 资金 100.00 / 广度 91.99 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- Uncertain:Alleged Binance Life Token BSC Launch Discussion | BSC | 点火期 | 强度 75.99 | 质量 75.67
-  - 主题摘要：According to wangyan's post, the OKX-related token on the X chain has reached a 300K market cap, and wangyan questioned the pricing of the BSC-based token '币安生活' (Binance Life), n…
-  - 资金 100.00 / 广度 89.05 / 确认 4.32 / 脆弱性 24.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- BTCdayu Adopts Pleasant Goat Avatar | BSC | 点火期 | 强度 75.55 | 质量 72.93
-  - 主题摘要：According to 大宇's post, 大宇 announced the adoption of a new profile avatar featuring the cartoon character Pleasant Goat (喜羊羊), crediting @HandsomeDaddddy for the design. 大宇 explai…
-  - 资金 100.00 / 广度 92.48 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
-- 「Big Chili Pepper」Meme Image Trends on Douyin | BSC | 降温中 | 强度 73.43 | 质量 64.00
-  - 主题摘要：According to Maxim Kouassi Tano's post, a viral Meme图 with the concept 'humans evolved from big chili peppers' has reached No. 9 on Douyin's trending search list. Multiple tokens…
-  - 资金 100.00 / 广度 70.23 / 确认 4.32 / 脆弱性 14.00
-  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
-- QTSwap Launches Creation Launchpad Initiative | BSC | 点火期 | 强度 72.63 | 质量 71.28
+- QTSwap Launches Creation Launchpad Initiative | BSC | 降温中 | 强度 77.67 | 质量 71.96
   - 主题摘要：According to QTSwap's post, the platform stated it is working on a project aimed at restoring the early DeFi era and encouraging a 'joint market-making' model. QTSwap announced th…
   - 资金 100.00 / 广度 100.00 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察该主题能否重新回到正净流入，或出现新的催化。
+- Auda City Moonbase Concept | BSC | 点火期 | 强度 76.50 | 质量 74.37
+  - 主题摘要：According to gettindevvy_'s post, the user is establishing a Moonbase and referencing Elon Musk's post about naming it 'Auda City.' The post connects Moonbase and Auda City concep…
+  - 资金 100.00 / 广度 85.11 / 确认 4.32 / 脆弱性 24.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- Alleged 'Bao Fu Xiao Yang' Meme Coin Promotion | BSC | 点火期 | 强度 73.04 | 质量 69.26
+  - 主题摘要：According to 堂妹's post, a figure claiming to be the official Bing Dwen Dwen team allegedly announced a Year of the Sheep mascot called '豹富-小羊' (Bao Fu Xiao Yang), featuring a gold…
+  - 资金 100.00 / 广度 91.85 / 确认 4.32 / 脆弱性 14.00
+  - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
+- Alleged Sheep Mascot Linked to 'YangYang De Yi' | BSC | 点火期 | 强度 72.85 | 质量 69.02
+  - 主题摘要：According to Dirssss's post, the author shared a link and commented that the symbolism is better, while referring to a 'CCTV-certified cash sheep.' The post provides limited conte…
+  - 资金 100.00 / 广度 89.82 / 确认 4.32 / 脆弱性 14.00
   - 下一个观察条件：继续观察社交热度能否真正转化为持续净流入。
 
 ## 轮动地图
 
-- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 81.36，其中已确认叙事 0 个。
-- Alleged Anthropig Token Tied to Viral Claude Meme 正在向主线升级: Solana 上该叙事处于“新出现”状态，值得持续跟踪。
-- Alleged 2027 Token Linked to Kevin Xu 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
+- Solana 正在承接最密集的叙事集合: 当前平均叙事强度为 83.19，其中已确认叙事 0 个。
+- Auda City Moonbase Concept 正在向主线升级: BSC 上该叙事处于“新出现”状态，值得持续跟踪。
+- Folio 需要防止叙事惯性误判: Solana 上该叙事已经边际转弱，不能再只看过去热度。
 
 ## 质量榜
 
-- toly Comments on Spoderman Token | 质量 83.07 | 可交易性 100.00 | 风险 低
-- Alleged Anthropig Token Tied to Viral Claude Meme | 质量 80.06 | 可交易性 100.00 | 风险 低
-- Uncertain:Chinese MEME 'Zao Lang' Concept Promotion | 质量 76.46 | 可交易性 100.00 | 风险 低
-- Uncertain:Alleged Binance Life Token BSC Launch Discussion | 质量 75.67 | 可交易性 100.00 | 风险 低
-- Sun Yuchen Calls for Big Results in 2027 | 质量 75.05 | 可交易性 100.00 | 风险 低
-- BTCdayu Adopts Pleasant Goat Avatar | 质量 72.93 | 可交易性 100.00 | 风险 低
-- Ketnipz Post Gains 50K Likes | 质量 72.68 | 可交易性 96.13 | 风险 低
-- Alleged 2027 Token Linked to Kevin Xu | 质量 72.52 | 可交易性 92.26 | 风险 低
-- 2027 Leaks Meme Trending on TikTok | 质量 72.24 | 可交易性 92.28 | 风险 低
-- QTSwap Launches Creation Launchpad Initiative | 质量 71.28 | 可交易性 100.00 | 风险 低
+- alon Bullish Market Outlook for 2027 | 质量 78.09 | 可交易性 100.00 | 风险 低
+- 2027 WILL BE GREAT⁠ | 质量 77.66 | 可交易性 100.00 | 风险 低
+- 2027 Leaks Meme Trending on TikTok | 质量 77.42 | 可交易性 100.00 | 风险 低
+- Pope Leo XIV's Dog Named Max | 质量 77.14 | 可交易性 100.00 | 风险 低
+- Ketnipz Post Gains 50K Likes | 质量 77.10 | 可交易性 100.00 | 风险 低
+- Alleged Launch of Mr 2027 Guy Token | 质量 77.10 | 可交易性 100.00 | 风险 低
+- Kevin Xu Bullish on NIVEK | 质量 77.10 | 可交易性 100.00 | 风险 低
+- Uncertain:Chinese MEME 'Zao Lang' Concept Promotion | 质量 76.55 | 可交易性 100.00 | 风险 低
+- Folio | 质量 75.70 | 可交易性 100.00 | 风险 低
+- Sun Yuchen Calls for Big Results in 2027 | 质量 75.25 | 可交易性 100.00 | 风险 低
 
 ## 伪叙事风险
 
-- Uncertain:Chinese MEME 'Zao Lang' Concept Promotion | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- Uncertain:Alleged Binance Life Token BSC Launch Discussion | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
-- BTCdayu Adopts Pleasant Goat Avatar | 风险 51.82 | 原因：流动性偏薄
-- QTSwap Launches Creation Launchpad Initiative | 风险 51.82 | 原因：流动性偏薄
+- Auda City Moonbase Concept | 风险 57.02 | 原因：流动性偏薄、近 1 小时净流入转负
+- Uncertain:Chinese MEME 'Zao Lang' Concept Promotion | 风险 51.82 | 原因：流动性偏薄
+- Alleged 'Bao Fu Xiao Yang' Meme Coin Promotion | 风险 51.82 | 原因：流动性偏薄
+- Alleged Sheep Mascot Linked to 'YangYang De Yi' | 风险 51.82 | 原因：流动性偏薄
 - Sun Yuchen Calls for Big Results in 2027 | 风险 45.02 | 原因：流动性偏薄、近 1 小时净流入转负
 
 ## 信号台
 
 - 造浪 | BSC | 看多 | 新鲜度 100.00 | Uncertain:Chinese MEME 'Zao Lang' Concept Promotion
 - QUANT | Solana | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
-- FUDEL | Solana | 看多 | 新鲜度 100.00 | toly Comments on Spoderman Token
 - PCT | Solana | 看多 | 新鲜度 100.00 | 暂无直接叙事映射
 - CAS | BSC | 看多 | 新鲜度 99.93 | 暂无直接叙事映射
-- FIDEL | Solana | 看多 | 新鲜度 97.69 | toly Comments on Spoderman Token
 - 10000x | BSC | 看多 | 新鲜度 92.14 | 暂无直接叙事映射
+- FUDEL | Solana | 看多 | 新鲜度 90.84 | 暂无直接叙事映射
+- FIDEL | Solana | 看多 | 新鲜度 85.69 | 暂无直接叙事映射
 - DONOR | BSC | 看多 | 新鲜度 78.14 | 暂无直接叙事映射
 - MEMOZ | BSC | 看多 | 新鲜度 75.29 | 暂无直接叙事映射
 - QUADRA | Base | 看多 | 新鲜度 50.47 | 暂无直接叙事映射
@@ -137,8 +137,8 @@
 ## Square 草稿
 
 今日币安叙事中枢观察：
-1. 当前最强叙事：toly Comments on Spoderman Token（Solana，分数 82.42）
-2. 共振最强代币：ZEC（Solana，共振 100.0）
-3. 记忆层变化：Alleged 2027 Token Linked to Kevin Xu 当前为“新出现”
+1. 当前最强叙事：Folio（Solana，分数 85.19）
+2. 共振最强代币：MAX（Solana，共振 100.0）
+3. 记忆层变化：Folio 当前为“新出现”
 4. 最新官方催化：Binance Will Support Potential Excise Distribution for EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SQQQ, TQQQ, UVXY, SPY via bStocks
 #Binance #NarrativeOS #OpenClaw
